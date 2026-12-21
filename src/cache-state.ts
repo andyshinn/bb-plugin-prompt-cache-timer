@@ -55,9 +55,11 @@ export function warnThresholdMs(ttlMs: number, warnPercent: number, warnMinSecon
 export function deriveState(input: DeriveStateInput): CacheState {
   const { snapshot, isRunning, override, userTable, settings, now } = input;
   if (override === "hide") return { kind: "hidden", ttl: null, remainingMs: null, expiresAt: null };
-  if (!snapshot) return isRunning ? { ...UNKNOWN, kind: "active" } : UNKNOWN;
+  if (!snapshot) return UNKNOWN;
 
   const ttl = resolveTtl({ override, snapshot, userTable, showEstimates: settings.showEstimates });
+  // No TTL (OpenCode, ACP, unknown providers): show nothing in any state.
+  if (!ttl) return UNKNOWN;
   if (isRunning) return { kind: "active", ttl, remainingMs: null, expiresAt: null };
   if (snapshot.usageAt === null || snapshot.anchorAt === null) return UNKNOWN;
 
@@ -73,7 +75,6 @@ export function deriveState(input: DeriveStateInput): CacheState {
   ) {
     return { kind: "none", ttl, remainingMs: null, expiresAt: null };
   }
-  if (!ttl) return UNKNOWN;
 
   const expiresAt = snapshot.anchorAt + ttl.ttlMs;
   const remainingMs = expiresAt - now;

@@ -73,6 +73,13 @@ test("ticker never runs faster than 1 Hz and freshens a stale clock", () => {
   assert.equal(calls, 1);
 });
 
+test("a stopped ticker does not hand out a stale clock", () => {
+  const fake = fakeTimers();
+  const ticker = createTicker(fake.timers);
+  fake.advance(10 * MINUTE);
+  assert.equal(ticker.now(), 10 * MINUTE);
+});
+
 test("skew estimate takes the largest sample and ignores repeats and nonsense", () => {
   const skew = createSkewEstimator();
   assert.equal(skew.offsetMs(), 0);
