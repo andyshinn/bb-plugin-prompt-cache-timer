@@ -20,16 +20,19 @@ Each spot can be turned off in Settings → Installed plugins → Prompt Cache T
 
 1. The thread's override, if you set one.
 2. The TTL the provider reports. bb's Claude Code and Pi providers report
-   `promptCacheTtlMs` (5 min or 1 h) on every turn.
+   `promptCacheTtlMs` (5 min or 1 h) when the usage data says which TTL was
+   written, which is normally the case.
 3. Your `ttlTable` setting.
 4. Built-in defaults, shown with a `~` because they are estimates. Codex:
    30 min for GPT-5.6 and later, 5 min for older models. Claude Code and Pi:
    5 min when the provider doesn't report one.
 
-Each cache read refreshes the TTL. The countdown starts from the estimated
-start of the thread's last model request: the cache lifetime counts from when
-a request starts, not when it ends. Providers can evict entries early, so treat
-the countdown as an upper bound.
+Whether a cache read refreshes the TTL depends on the provider. Anthropic and
+OpenAI's 30-minute caches refresh on every read; OpenAI's 12-hour entries do
+not. The countdown starts from the estimated start of the thread's last model
+request, because the cache lifetime counts from when a request starts, not
+when it ends. Providers can evict entries early, so treat the countdown as an
+upper bound.
 
 ### `ttlTable` example
 

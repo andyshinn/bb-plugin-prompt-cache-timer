@@ -18,15 +18,18 @@ the next turn re-reads the whole context uncached: slower and more expensive.
 
 ## Providers
 
-- **Claude Code and Pi**: exact. bb reports the TTL each turn used (5 min or 1 hour).
+- **Claude Code and Pi**: exact when bb reports the TTL a turn used (5 min or 1 hour),
+  which it normally does. Otherwise a 5-minute estimate, marked `~`.
 - **Codex**: estimated, marked `~`. 30 min for GPT-5.6 and later, from OpenAI's
   documented minimum, and 5 min for older models.
 - **Others**: add rows to the TTL table setting, for example
   `[{"provider":"acp","ttl":"5m"}]`.
 
-Each cache read refreshes the TTL. The countdown starts at the estimated start
-of the last model request and is an upper bound: providers can evict entries
-early.
+Whether a cache read refreshes the TTL depends on the provider. Anthropic and
+OpenAI's 30-minute caches refresh on every read; OpenAI's 12-hour entries do
+not. The countdown estimates how long the cache stays available, counting from
+the estimated start of the last model request. Treat it as an upper bound:
+providers can evict entries early.
 
 ## Settings
 
