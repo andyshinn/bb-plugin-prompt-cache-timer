@@ -35,12 +35,12 @@ export interface DefaultTableRow extends TtlTableRow {
 
 /** Built-in defaults (SPEC §5.1). First match wins. */
 export const DEFAULT_TTL_TABLE: readonly DefaultTableRow[] = [
-  { provider: "claude-code", ttlMs: 5 * MINUTE, note: "Claude Code: 5 min default when not reported" },
-  { provider: "pi", ttlMs: 5 * MINUTE, note: "Pi: short retention default" },
-  { provider: "codex", model: "gpt-5.6*", ttlMs: 30 * MINUTE, note: "Codex: 30 min (OpenAI GPT-5.6+ minimum)" },
-  { provider: "codex", model: "gpt-6*", ttlMs: 30 * MINUTE, note: "Codex: 30 min (OpenAI GPT-5.6+ minimum)" },
-  { provider: "codex", model: "gpt-7*", ttlMs: 30 * MINUTE, note: "Codex: 30 min (OpenAI GPT-5.6+ minimum)" },
-  { provider: "codex", ttlMs: 5 * MINUTE, note: "Codex: 5 min (in-memory retention, older models)" },
+  { provider: "claude-code", ttlMs: 5 * MINUTE, note: "Claude Code default when no TTL is reported" },
+  { provider: "pi", ttlMs: 5 * MINUTE, note: "Pi short-retention default" },
+  { provider: "codex", model: "gpt-5.6*", ttlMs: 30 * MINUTE, note: "OpenAI 30-min minimum for GPT-5.6+" },
+  { provider: "codex", model: "gpt-6*", ttlMs: 30 * MINUTE, note: "OpenAI 30-min minimum for GPT-5.6+" },
+  { provider: "codex", model: "gpt-7*", ttlMs: 30 * MINUTE, note: "OpenAI 30-min minimum for GPT-5.6+" },
+  { provider: "codex", ttlMs: 5 * MINUTE, note: "OpenAI in-memory retention, older models" },
 ];
 
 /** Case-insensitive glob where `*` matches any run of characters. */

@@ -46,7 +46,7 @@ export interface ResolvedTtl {
   source: TtlSource;
   /** True for table-derived values; the UI prefixes them with `~`. */
   estimated: boolean;
-  /** Human note for tooltips, e.g. "Codex: 30 min table default". */
+  /** Human note for tooltips, e.g. "OpenAI 30-min minimum for GPT-5.6+". */
   note?: string;
 }
 

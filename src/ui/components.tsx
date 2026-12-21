@@ -149,7 +149,7 @@ function CacheChipForThread({ threadId }: { threadId: string }) {
           </div>
           {state.ttl?.estimated ? (
             <p className="text-xs text-muted-foreground">
-              Estimated{state.ttl.note ? ` (${state.ttl.note})` : ""}: this provider doesn't report its TTL.
+              Estimated: this provider doesn't report its TTL.
             </p>
           ) : null}
         </div>
