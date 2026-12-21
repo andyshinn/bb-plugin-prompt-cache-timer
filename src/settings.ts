@@ -24,7 +24,7 @@ export const settingsDescriptors = {
   sidebarBadge: {
     type: "select",
     label: "Sidebar badge (needs Organize → Rows → Metadata)",
-    options: [...SIDEBAR_MODES],
+    options: [...SIDEBAR_MODES] as string[],
     experimental_optionLabels: {
       off: "Off",
       warm: "Only while warm",

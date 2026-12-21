@@ -1,0 +1,5808 @@
+{
+ "providerId": "claude-code",
+ "threadId": "thr_fixture_claude_code",
+ "events": [
+  {
+   "id": "evt_wktrmcd5ge",
+   "seq": 1,
+   "createdAt": 1797877942276,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_gbh8idfdfb",
+    "execution": {
+     "model": "claude-opus-5-5",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_veqgq28kvu",
+   "seq": 20,
+   "createdAt": 1797877943956,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_5554uw94tv",
+   "seq": 25,
+   "createdAt": 1797877946431,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_y4ngaudtga",
+   "seq": 28,
+   "createdAt": 1797877946436,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_7bhzxw2yhe",
+   "seq": 30,
+   "createdAt": 1797877947060,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_nnrtg5kgzp",
+   "seq": 32,
+   "createdAt": 1797877947798,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_2jhbz99nmw",
+   "seq": 34,
+   "createdAt": 1797877949307,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_jjb5m5e89g",
+   "seq": 35,
+   "createdAt": 1797877949313,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_n9b9ureen2",
+   "seq": 37,
+   "createdAt": 1797877952334,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_i6p5953dew",
+   "seq": 38,
+   "createdAt": 1797877952764,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_upamjeppkx",
+   "seq": 40,
+   "createdAt": 1797877955325,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i5"
+    }
+   }
+  },
+  {
+   "id": "evt_vv6e94ctsw",
+   "seq": 41,
+   "createdAt": 1797877956062,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i5"
+    }
+   }
+  },
+  {
+   "id": "evt_8k66tuva5w",
+   "seq": 42,
+   "createdAt": 1797877959264,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i6"
+    }
+   }
+  },
+  {
+   "id": "evt_d8r73ki92d",
+   "seq": 46,
+   "createdAt": 1797877960019,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i6"
+    }
+   }
+  },
+  {
+   "id": "evt_4dw69tcwz9",
+   "seq": 48,
+   "createdAt": 1797877960630,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i7"
+    }
+   }
+  },
+  {
+   "id": "evt_r8in5dcacf",
+   "seq": 49,
+   "createdAt": 1797877960763,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i7"
+    }
+   }
+  },
+  {
+   "id": "evt_junaqzajmh",
+   "seq": 50,
+   "createdAt": 1797877963866,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i8"
+    }
+   }
+  },
+  {
+   "id": "evt_mjnnkqbu2f",
+   "seq": 63,
+   "createdAt": 1797877965979,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i8"
+    }
+   }
+  },
+  {
+   "id": "evt_ig3wtkzvhq",
+   "seq": 65,
+   "createdAt": 1797877966682,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i9"
+    }
+   }
+  },
+  {
+   "id": "evt_vxdsdbzas6",
+   "seq": 66,
+   "createdAt": 1797877966963,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i9"
+    }
+   }
+  },
+  {
+   "id": "evt_b6dyhdqd78",
+   "seq": 67,
+   "createdAt": 1797877970154,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i10"
+    }
+   }
+  },
+  {
+   "id": "evt_z2dwcjzvkr",
+   "seq": 78,
+   "createdAt": 1797877972714,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i10"
+    }
+   }
+  },
+  {
+   "id": "evt_x8cq4bxxh9",
+   "seq": 79,
+   "createdAt": 1797877972714,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i11"
+    }
+   }
+  },
+  {
+   "id": "evt_9957bu7uzg",
+   "seq": 82,
+   "createdAt": 1797877972718,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i11"
+    }
+   }
+  },
+  {
+   "id": "evt_t6nzamgnat",
+   "seq": 84,
+   "createdAt": 1797877974072,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i12"
+    }
+   }
+  },
+  {
+   "id": "evt_bdnn6e28si",
+   "seq": 85,
+   "createdAt": 1797877974197,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i12"
+    }
+   }
+  },
+  {
+   "id": "evt_9hd4y3qtjs",
+   "seq": 87,
+   "createdAt": 1797877976305,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i13"
+    }
+   }
+  },
+  {
+   "id": "evt_vari9fbtyr",
+   "seq": 88,
+   "createdAt": 1797877976948,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i13"
+    }
+   }
+  },
+  {
+   "id": "evt_e4xi8i5bdv",
+   "seq": 89,
+   "createdAt": 1797877979932,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i14"
+    }
+   }
+  },
+  {
+   "id": "evt_r23pk7khxf",
+   "seq": 92,
+   "createdAt": 1797877979933,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i14"
+    }
+   }
+  },
+  {
+   "id": "evt_4gke48z46j",
+   "seq": 94,
+   "createdAt": 1797877980803,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i15"
+    }
+   }
+  },
+  {
+   "id": "evt_9s2tdmktzs",
+   "seq": 95,
+   "createdAt": 1797877981091,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i15"
+    }
+   }
+  },
+  {
+   "id": "evt_7ebtwsmxud",
+   "seq": 97,
+   "createdAt": 1797877983876,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i16"
+    }
+   }
+  },
+  {
+   "id": "evt_uskimqyu44",
+   "seq": 98,
+   "createdAt": 1797877984201,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i16"
+    }
+   }
+  },
+  {
+   "id": "evt_pqmcyzmhe2",
+   "seq": 99,
+   "createdAt": 1797877986398,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i17"
+    }
+   }
+  },
+  {
+   "id": "evt_4iyxxmhr48",
+   "seq": 102,
+   "createdAt": 1797877986407,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i17"
+    }
+   }
+  },
+  {
+   "id": "evt_qhbqhpckxq",
+   "seq": 104,
+   "createdAt": 1797877987751,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i18"
+    }
+   }
+  },
+  {
+   "id": "evt_jgihu99m3b",
+   "seq": 105,
+   "createdAt": 1797877987992,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i18"
+    }
+   }
+  },
+  {
+   "id": "evt_skfqha9cb5",
+   "seq": 106,
+   "createdAt": 1797877991265,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i19"
+    }
+   }
+  },
+  {
+   "id": "evt_mvppsczkx8",
+   "seq": 226,
+   "createdAt": 1797878032330,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i19"
+    }
+   }
+  },
+  {
+   "id": "evt_w7m8qe4ggb",
+   "seq": 228,
+   "createdAt": 1797878033341,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i20"
+    }
+   }
+  },
+  {
+   "id": "evt_tazhhfptzj",
+   "seq": 229,
+   "createdAt": 1797878033548,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i20"
+    }
+   }
+  },
+  {
+   "id": "evt_f97n78fq4s",
+   "seq": 230,
+   "createdAt": 1797878035209,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i21"
+    }
+   }
+  },
+  {
+   "id": "evt_zwhvjjv593",
+   "seq": 233,
+   "createdAt": 1797878035216,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i21"
+    }
+   }
+  },
+  {
+   "id": "evt_7b7j4mtrd4",
+   "seq": 235,
+   "createdAt": 1797878037355,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i22"
+    }
+   }
+  },
+  {
+   "id": "evt_qwsjw3t4ec",
+   "seq": 236,
+   "createdAt": 1797878037534,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i22"
+    }
+   }
+  },
+  {
+   "id": "evt_rirfkbcn6m",
+   "seq": 237,
+   "createdAt": 1797878040406,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i23"
+    }
+   }
+  },
+  {
+   "id": "evt_mybisqqn7t",
+   "seq": 247,
+   "createdAt": 1797878042203,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i23"
+    }
+   }
+  },
+  {
+   "id": "evt_ii4juvvw3q",
+   "seq": 249,
+   "createdAt": 1797878042999,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i24"
+    }
+   }
+  },
+  {
+   "id": "evt_rfmizdbdij",
+   "seq": 250,
+   "createdAt": 1797878043154,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i24"
+    }
+   }
+  },
+  {
+   "id": "evt_8vb4cntk6d",
+   "seq": 251,
+   "createdAt": 1797878045792,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i25"
+    }
+   }
+  },
+  {
+   "id": "evt_2ykbq2ifq2",
+   "seq": 285,
+   "createdAt": 1797878058654,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i25"
+    }
+   }
+  },
+  {
+   "id": "evt_ahtvbjgqkk",
+   "seq": 287,
+   "createdAt": 1797878059739,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i26"
+    }
+   }
+  },
+  {
+   "id": "evt_kwndi6y5fi",
+   "seq": 288,
+   "createdAt": 1797878059912,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i26"
+    }
+   }
+  },
+  {
+   "id": "evt_6zquggxprx",
+   "seq": 289,
+   "createdAt": 1797878063738,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i27"
+    }
+   }
+  },
+  {
+   "id": "evt_zhnzrsmgq4",
+   "seq": 292,
+   "createdAt": 1797878063746,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i27"
+    }
+   }
+  },
+  {
+   "id": "evt_3aj9qmgnbm",
+   "seq": 294,
+   "createdAt": 1797878065586,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i28"
+    }
+   }
+  },
+  {
+   "id": "evt_fp5fxqawgk",
+   "seq": 295,
+   "createdAt": 1797878065705,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i28"
+    }
+   }
+  },
+  {
+   "id": "evt_8ing3qumtn",
+   "seq": 296,
+   "createdAt": 1797878068189,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i29"
+    }
+   }
+  },
+  {
+   "id": "evt_v3pkg6qvk4",
+   "seq": 319,
+   "createdAt": 1797878079055,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i29"
+    }
+   }
+  },
+  {
+   "id": "evt_p9tm9px5w9",
+   "seq": 320,
+   "createdAt": 1797878079055,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i30"
+    }
+   }
+  },
+  {
+   "id": "evt_z6ydf62bvp",
+   "seq": 323,
+   "createdAt": 1797878079055,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i30"
+    }
+   }
+  },
+  {
+   "id": "evt_ptrh3wf5px",
+   "seq": 325,
+   "createdAt": 1797878087532,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i31"
+    }
+   }
+  },
+  {
+   "id": "evt_7jmkwhdpac",
+   "seq": 326,
+   "createdAt": 1797878087805,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i31"
+    }
+   }
+  },
+  {
+   "id": "evt_z5gtnisx7f",
+   "seq": 327,
+   "createdAt": 1797878091029,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i32"
+    }
+   }
+  },
+  {
+   "id": "evt_nhes2uim29",
+   "seq": 330,
+   "createdAt": 1797878091037,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i32"
+    }
+   }
+  },
+  {
+   "id": "evt_a27f8wexfk",
+   "seq": 332,
+   "createdAt": 1797878092229,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i33"
+    }
+   }
+  },
+  {
+   "id": "evt_sactwhf359",
+   "seq": 333,
+   "createdAt": 1797878093987,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i33"
+    }
+   }
+  },
+  {
+   "id": "evt_xz2mx7jeie",
+   "seq": 334,
+   "createdAt": 1797878095438,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i34"
+    }
+   }
+  },
+  {
+   "id": "evt_qa4iwngawh",
+   "seq": 337,
+   "createdAt": 1797878095438,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i34"
+    }
+   }
+  },
+  {
+   "id": "evt_dujsnq7fsy",
+   "seq": 339,
+   "createdAt": 1797878112791,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i35"
+    }
+   }
+  },
+  {
+   "id": "evt_faiq92y6ge",
+   "seq": 342,
+   "createdAt": 1797878122939,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i36"
+    }
+   }
+  },
+  {
+   "id": "evt_i4x9ejp2zx",
+   "seq": 344,
+   "createdAt": 1797878122984,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i35"
+    }
+   }
+  },
+  {
+   "id": "evt_zzquy8emxv",
+   "seq": 345,
+   "createdAt": 1797878123018,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i36"
+    }
+   }
+  },
+  {
+   "id": "evt_w8cg2y2ggc",
+   "seq": 346,
+   "createdAt": 1797878124993,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i37"
+    }
+   }
+  },
+  {
+   "id": "evt_tf223u7f4e",
+   "seq": 349,
+   "createdAt": 1797878125003,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i37"
+    }
+   }
+  },
+  {
+   "id": "evt_i7udjndhgv",
+   "seq": 350,
+   "createdAt": 1797878125003,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i38"
+    }
+   }
+  },
+  {
+   "id": "evt_t34snssyjr",
+   "seq": 353,
+   "createdAt": 1797878125003,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i38"
+    }
+   }
+  },
+  {
+   "id": "evt_y8zxi9q46d",
+   "seq": 355,
+   "createdAt": 1797878134235,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i39"
+    }
+   }
+  },
+  {
+   "id": "evt_u3ddj2guen",
+   "seq": 358,
+   "createdAt": 1797878146986,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i40"
+    }
+   }
+  },
+  {
+   "id": "evt_tead8mbier",
+   "seq": 360,
+   "createdAt": 1797878147028,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i39"
+    }
+   }
+  },
+  {
+   "id": "evt_u7g5phbwfr",
+   "seq": 361,
+   "createdAt": 1797878147064,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i40"
+    }
+   }
+  },
+  {
+   "id": "evt_mqcpbhuu7j",
+   "seq": 362,
+   "createdAt": 1797878149032,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i41"
+    }
+   }
+  },
+  {
+   "id": "evt_ybnyw6t7n6",
+   "seq": 365,
+   "createdAt": 1797878149040,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i41"
+    }
+   }
+  },
+  {
+   "id": "evt_xu83ywjgkr",
+   "seq": 366,
+   "createdAt": 1797878149040,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i42"
+    }
+   }
+  },
+  {
+   "id": "evt_8h39t7wphu",
+   "seq": 369,
+   "createdAt": 1797878149043,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i42"
+    }
+   }
+  },
+  {
+   "id": "evt_f7zr65cnbp",
+   "seq": 371,
+   "createdAt": 1797878154640,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i43"
+    }
+   }
+  },
+  {
+   "id": "evt_4nfudaz9f5",
+   "seq": 372,
+   "createdAt": 1797878154839,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i43"
+    }
+   }
+  },
+  {
+   "id": "evt_3evqb8mthe",
+   "seq": 373,
+   "createdAt": 1797878157332,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i44"
+    }
+   }
+  },
+  {
+   "id": "evt_v6bpue4jv8",
+   "seq": 376,
+   "createdAt": 1797878157341,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i44"
+    }
+   }
+  },
+  {
+   "id": "evt_4aip8v6u5a",
+   "seq": 378,
+   "createdAt": 1797878167827,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i45"
+    }
+   }
+  },
+  {
+   "id": "evt_jysphtm66y",
+   "seq": 381,
+   "createdAt": 1797878179630,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i46"
+    }
+   }
+  },
+  {
+   "id": "evt_eninqmyuj2",
+   "seq": 383,
+   "createdAt": 1797878179676,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i45"
+    }
+   }
+  },
+  {
+   "id": "evt_bbxnehhv99",
+   "seq": 384,
+   "createdAt": 1797878179713,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i46"
+    }
+   }
+  },
+  {
+   "id": "evt_8fst4eb95h",
+   "seq": 385,
+   "createdAt": 1797878181703,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i47"
+    }
+   }
+  },
+  {
+   "id": "evt_dfw2pr3ac7",
+   "seq": 388,
+   "createdAt": 1797878181713,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i47"
+    }
+   }
+  },
+  {
+   "id": "evt_hy3eymsq7p",
+   "seq": 390,
+   "createdAt": 1797878195920,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i48"
+    }
+   }
+  },
+  {
+   "id": "evt_kgxk9b39bf",
+   "seq": 391,
+   "createdAt": 1797878196250,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i48"
+    }
+   }
+  },
+  {
+   "id": "evt_qz7m2m9wqw",
+   "seq": 392,
+   "createdAt": 1797878199908,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i49"
+    }
+   }
+  },
+  {
+   "id": "evt_pd7n2ijgv3",
+   "seq": 395,
+   "createdAt": 1797878199910,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i49"
+    }
+   }
+  },
+  {
+   "id": "evt_mn26jb7xaf",
+   "seq": 397,
+   "createdAt": 1797878200518,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i50"
+    }
+   }
+  },
+  {
+   "id": "evt_7s6pr496n6",
+   "seq": 398,
+   "createdAt": 1797878201256,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i50"
+    }
+   }
+  },
+  {
+   "id": "evt_yr9gb9szj6",
+   "seq": 399,
+   "createdAt": 1797878204299,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i51"
+    }
+   }
+  },
+  {
+   "id": "evt_fzbzfxwfsk",
+   "seq": 431,
+   "createdAt": 1797878220096,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i51"
+    }
+   }
+  },
+  {
+   "id": "evt_8yhi94di8t",
+   "seq": 432,
+   "createdAt": 1797878220096,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i52"
+    }
+   }
+  },
+  {
+   "id": "evt_47qym444za",
+   "seq": 435,
+   "createdAt": 1797878220105,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i52"
+    }
+   }
+  },
+  {
+   "id": "evt_299zy22gu6",
+   "seq": 437,
+   "createdAt": 1797878226618,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i53"
+    }
+   }
+  },
+  {
+   "id": "evt_xvzphuytcg",
+   "seq": 438,
+   "createdAt": 1797878226754,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i53"
+    }
+   }
+  },
+  {
+   "id": "evt_6q696nw5wk",
+   "seq": 439,
+   "createdAt": 1797878230086,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i54"
+    }
+   }
+  },
+  {
+   "id": "evt_adccsnicmn",
+   "seq": 443,
+   "createdAt": 1797878230994,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i54"
+    }
+   }
+  },
+  {
+   "id": "evt_q78ugsajqu",
+   "seq": 445,
+   "createdAt": 1797878232658,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i55"
+    }
+   }
+  },
+  {
+   "id": "evt_fbyn58ihgs",
+   "seq": 448,
+   "createdAt": 1797878239441,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i56"
+    }
+   }
+  },
+  {
+   "id": "evt_sm846mnq35",
+   "seq": 450,
+   "createdAt": 1797878239499,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i55"
+    }
+   }
+  },
+  {
+   "id": "evt_3bi5wimt56",
+   "seq": 451,
+   "createdAt": 1797878239525,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i56"
+    }
+   }
+  },
+  {
+   "id": "evt_u8fgrqsqub",
+   "seq": 452,
+   "createdAt": 1797878242550,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i57"
+    }
+   }
+  },
+  {
+   "id": "evt_sk2h6b6rim",
+   "seq": 455,
+   "createdAt": 1797878242560,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i57"
+    }
+   }
+  },
+  {
+   "id": "evt_fkxuy79rb4",
+   "seq": 457,
+   "createdAt": 1797878242786,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i58"
+    }
+   }
+  },
+  {
+   "id": "evt_vbyhjny2fn",
+   "seq": 458,
+   "createdAt": 1797878242998,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i58"
+    }
+   }
+  },
+  {
+   "id": "evt_r8366xn62r",
+   "seq": 460,
+   "createdAt": 1797878253488,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i59"
+    }
+   }
+  },
+  {
+   "id": "evt_r9b9u3mngz",
+   "seq": 461,
+   "createdAt": 1797878253530,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i59"
+    }
+   }
+  },
+  {
+   "id": "evt_zkwhii469f",
+   "seq": 462,
+   "createdAt": 1797878256964,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i60"
+    }
+   }
+  },
+  {
+   "id": "evt_b5dc8sggaa",
+   "seq": 473,
+   "createdAt": 1797878260397,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i60"
+    }
+   }
+  },
+  {
+   "id": "evt_ej2zqys3ag",
+   "seq": 474,
+   "createdAt": 1797878260397,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i61"
+    }
+   }
+  },
+  {
+   "id": "evt_6eqnzq47me",
+   "seq": 477,
+   "createdAt": 1797878260397,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i61"
+    }
+   }
+  },
+  {
+   "id": "evt_nxx3mavddu",
+   "seq": 479,
+   "createdAt": 1797878284208,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i62"
+    }
+   }
+  },
+  {
+   "id": "evt_7mfywib4cx",
+   "seq": 480,
+   "createdAt": 1797878284255,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i62"
+    }
+   }
+  },
+  {
+   "id": "evt_92mhcrgu8v",
+   "seq": 481,
+   "createdAt": 1797878288390,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i63"
+    }
+   }
+  },
+  {
+   "id": "evt_ydz4daaece",
+   "seq": 484,
+   "createdAt": 1797878288396,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i63"
+    }
+   }
+  },
+  {
+   "id": "evt_7kkd4jg2sp",
+   "seq": 486,
+   "createdAt": 1797878289005,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i64"
+    }
+   }
+  },
+  {
+   "id": "evt_95cryh987e",
+   "seq": 487,
+   "createdAt": 1797878296776,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i64"
+    }
+   }
+  },
+  {
+   "id": "evt_9uesmbq8bq",
+   "seq": 488,
+   "createdAt": 1797878299745,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i65"
+    }
+   }
+  },
+  {
+   "id": "evt_mbgnt9uu3f",
+   "seq": 497,
+   "createdAt": 1797878301791,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i65"
+    }
+   }
+  },
+  {
+   "id": "evt_2c5t7gsmxs",
+   "seq": 499,
+   "createdAt": 1797878308522,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i66"
+    }
+   }
+  },
+  {
+   "id": "evt_qdbiwz99hx",
+   "seq": 500,
+   "createdAt": 1797878320438,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i66"
+    }
+   }
+  },
+  {
+   "id": "evt_cpvbyduev8",
+   "seq": 501,
+   "createdAt": 1797878325240,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i67"
+    }
+   }
+  },
+  {
+   "id": "evt_xycvk9pbv9",
+   "seq": 504,
+   "createdAt": 1797878325249,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i67"
+    }
+   }
+  },
+  {
+   "id": "evt_f6tpte33kd",
+   "seq": 505,
+   "createdAt": 1797878325249,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i68"
+    }
+   }
+  },
+  {
+   "id": "evt_wf3k66fvk3",
+   "seq": 508,
+   "createdAt": 1797878325249,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i68"
+    }
+   }
+  },
+  {
+   "id": "evt_4qac4fjec9",
+   "seq": 510,
+   "createdAt": 1797878327237,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i69"
+    }
+   }
+  },
+  {
+   "id": "evt_c9qc2pja7p",
+   "seq": 511,
+   "createdAt": 1797878333037,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i69"
+    }
+   }
+  },
+  {
+   "id": "evt_rfbtnndii2",
+   "seq": 512,
+   "createdAt": 1797878336250,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i70"
+    }
+   }
+  },
+  {
+   "id": "evt_eu47cyu9ni",
+   "seq": 525,
+   "createdAt": 1797878338326,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i70"
+    }
+   }
+  },
+  {
+   "id": "evt_vm9uq5umgv",
+   "seq": 527,
+   "createdAt": 1797878339114,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i71"
+    }
+   }
+  },
+  {
+   "id": "evt_eiwk5ysz4h",
+   "seq": 528,
+   "createdAt": 1797878339299,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i71"
+    }
+   }
+  },
+  {
+   "id": "evt_7efvewxdrq",
+   "seq": 529,
+   "createdAt": 1797878342413,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i72"
+    }
+   }
+  },
+  {
+   "id": "evt_t9hjawnnuh",
+   "seq": 539,
+   "createdAt": 1797878343314,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i72"
+    }
+   }
+  },
+  {
+   "id": "evt_734dm4y899",
+   "seq": 541,
+   "createdAt": 1797878343990,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i73"
+    }
+   }
+  },
+  {
+   "id": "evt_wjvta8yctn",
+   "seq": 542,
+   "createdAt": 1797878344225,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i73"
+    }
+   }
+  },
+  {
+   "id": "evt_pu968vmm28",
+   "seq": 543,
+   "createdAt": 1797878347138,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i74"
+    }
+   }
+  },
+  {
+   "id": "evt_n8uhwcu5ty",
+   "seq": 550,
+   "createdAt": 1797878348282,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i74"
+    }
+   }
+  },
+  {
+   "id": "evt_6qp95m8q34",
+   "seq": 551,
+   "createdAt": 1797878348282,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i75"
+    }
+   }
+  },
+  {
+   "id": "evt_bz5yp8nwxs",
+   "seq": 554,
+   "createdAt": 1797878348282,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i75"
+    }
+   }
+  },
+  {
+   "id": "evt_whqxrpwgg8",
+   "seq": 556,
+   "createdAt": 1797878349942,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i76"
+    }
+   }
+  },
+  {
+   "id": "evt_2g4st3hzwr",
+   "seq": 557,
+   "createdAt": 1797878350135,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i76"
+    }
+   }
+  },
+  {
+   "id": "evt_idynte56bp",
+   "seq": 558,
+   "createdAt": 1797878353730,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i77"
+    }
+   }
+  },
+  {
+   "id": "evt_ha59vm5pfn",
+   "seq": 561,
+   "createdAt": 1797878353740,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i77"
+    }
+   }
+  },
+  {
+   "id": "evt_6gcw4kq4tt",
+   "seq": 563,
+   "createdAt": 1797878354081,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i78"
+    }
+   }
+  },
+  {
+   "id": "evt_7znmjumjph",
+   "seq": 564,
+   "createdAt": 1797878354746,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i78"
+    }
+   }
+  },
+  {
+   "id": "evt_vg26je6zfy",
+   "seq": 565,
+   "createdAt": 1797878357883,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i79"
+    }
+   }
+  },
+  {
+   "id": "evt_xwfx75zwkz",
+   "seq": 572,
+   "createdAt": 1797878363666,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i79"
+    }
+   }
+  },
+  {
+   "id": "evt_3c7kkp9j2a",
+   "seq": 573,
+   "createdAt": 1797878363666,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i80"
+    }
+   }
+  },
+  {
+   "id": "evt_bse4td3yc2",
+   "seq": 576,
+   "createdAt": 1797878363673,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i80"
+    }
+   }
+  },
+  {
+   "id": "evt_f5bpg3i7e4",
+   "seq": 578,
+   "createdAt": 1797878383297,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i81"
+    }
+   }
+  },
+  {
+   "id": "evt_gxgdsdxasa",
+   "seq": 580,
+   "createdAt": 1797878384298,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i82"
+    }
+   }
+  },
+  {
+   "id": "evt_7ef7k75t3m",
+   "seq": 581,
+   "createdAt": 1797878384512,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i81"
+    }
+   }
+  },
+  {
+   "id": "evt_2h94isdwwf",
+   "seq": 582,
+   "createdAt": 1797878403445,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i82"
+    }
+   }
+  },
+  {
+   "id": "evt_aixfyez8y5",
+   "seq": 583,
+   "createdAt": 1797878406637,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i83"
+    }
+   }
+  },
+  {
+   "id": "evt_xbmiz4swy9",
+   "seq": 586,
+   "createdAt": 1797878406640,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i83"
+    }
+   }
+  },
+  {
+   "id": "evt_jqq47nz8a9",
+   "seq": 587,
+   "createdAt": 1797878406640,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i84"
+    }
+   }
+  },
+  {
+   "id": "evt_hktwrbg7id",
+   "seq": 590,
+   "createdAt": 1797878406640,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i84"
+    }
+   }
+  },
+  {
+   "id": "evt_r3ymwf9ip2",
+   "seq": 592,
+   "createdAt": 1797878408263,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i85"
+    }
+   }
+  },
+  {
+   "id": "evt_ykyde2gypn",
+   "seq": 593,
+   "createdAt": 1797878427555,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i85"
+    }
+   }
+  },
+  {
+   "id": "evt_gq69nv9ncm",
+   "seq": 594,
+   "createdAt": 1797878429633,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i86"
+    }
+   }
+  },
+  {
+   "id": "evt_xgssqv8h3e",
+   "seq": 597,
+   "createdAt": 1797878429633,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i86"
+    }
+   }
+  },
+  {
+   "id": "evt_ce4r9gj55p",
+   "seq": 598,
+   "createdAt": 1797878429643,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i87"
+    }
+   }
+  },
+  {
+   "id": "evt_89up2v4e29",
+   "seq": 601,
+   "createdAt": 1797878429643,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i87"
+    }
+   }
+  },
+  {
+   "id": "evt_frjipquwb4",
+   "seq": 603,
+   "createdAt": 1797878431526,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i88"
+    }
+   }
+  },
+  {
+   "id": "evt_6nzed5fdz9",
+   "seq": 604,
+   "createdAt": 1797878451379,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i88"
+    }
+   }
+  },
+  {
+   "id": "evt_wfgnmjkk7r",
+   "seq": 605,
+   "createdAt": 1797878455296,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i89"
+    }
+   }
+  },
+  {
+   "id": "evt_ui3v4khbq4",
+   "seq": 608,
+   "createdAt": 1797878455302,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i89"
+    }
+   }
+  },
+  {
+   "id": "evt_j9ztaq9r5g",
+   "seq": 609,
+   "createdAt": 1797878455302,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i90"
+    }
+   }
+  },
+  {
+   "id": "evt_kpw89qtgqx",
+   "seq": 612,
+   "createdAt": 1797878455302,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i90"
+    }
+   }
+  },
+  {
+   "id": "evt_bqnm3h4dmk",
+   "seq": 614,
+   "createdAt": 1797878456270,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i91"
+    }
+   }
+  },
+  {
+   "id": "evt_vr29jyzrtz",
+   "seq": 615,
+   "createdAt": 1797878457238,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i91"
+    }
+   }
+  },
+  {
+   "id": "evt_vy9d4mj2g3",
+   "seq": 617,
+   "createdAt": 1797878459362,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i92"
+    }
+   }
+  },
+  {
+   "id": "evt_n2c3h3bd26",
+   "seq": 618,
+   "createdAt": 1797878460422,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i92"
+    }
+   }
+  },
+  {
+   "id": "evt_gizxmpsuum",
+   "seq": 620,
+   "createdAt": 1797878463172,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i93"
+    }
+   }
+  },
+  {
+   "id": "evt_qz356pumai",
+   "seq": 621,
+   "createdAt": 1797878467851,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i93"
+    }
+   }
+  },
+  {
+   "id": "evt_zg78tqb6iq",
+   "seq": 623,
+   "createdAt": 1797878471191,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i94"
+    }
+   }
+  },
+  {
+   "id": "evt_czi99bf5zf",
+   "seq": 624,
+   "createdAt": 1797878486788,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i94"
+    }
+   }
+  },
+  {
+   "id": "evt_qz6atf72my",
+   "seq": 625,
+   "createdAt": 1797878490165,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i95"
+    }
+   }
+  },
+  {
+   "id": "evt_uxgmy2rfrb",
+   "seq": 634,
+   "createdAt": 1797878492085,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i95"
+    }
+   }
+  },
+  {
+   "id": "evt_4hj4n2x7my",
+   "seq": 636,
+   "createdAt": 1797878492332,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i96"
+    }
+   }
+  },
+  {
+   "id": "evt_gwtn37ktky",
+   "seq": 637,
+   "createdAt": 1797878492506,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i96"
+    }
+   }
+  },
+  {
+   "id": "evt_6u7bhy9nmy",
+   "seq": 639,
+   "createdAt": 1797878494737,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i97"
+    }
+   }
+  },
+  {
+   "id": "evt_hmdxegc8iw",
+   "seq": 640,
+   "createdAt": 1797878495457,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i97"
+    }
+   }
+  },
+  {
+   "id": "evt_6avxtrr6bw",
+   "seq": 642,
+   "createdAt": 1797878497529,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i98"
+    }
+   }
+  },
+  {
+   "id": "evt_gtwmpem5xi",
+   "seq": 643,
+   "createdAt": 1797878498294,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i98"
+    }
+   }
+  },
+  {
+   "id": "evt_hsc5zucjks",
+   "seq": 644,
+   "createdAt": 1797878500758,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i99"
+    }
+   }
+  },
+  {
+   "id": "evt_amqzgidt8p",
+   "seq": 647,
+   "createdAt": 1797878500765,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i99"
+    }
+   }
+  },
+  {
+   "id": "evt_r4ajaygfi3",
+   "seq": 648,
+   "createdAt": 1797878500765,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i100"
+    }
+   }
+  },
+  {
+   "id": "evt_2is7viz49g",
+   "seq": 651,
+   "createdAt": 1797878500765,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i100"
+    }
+   }
+  },
+  {
+   "id": "evt_m5vcpi6kp8",
+   "seq": 653,
+   "createdAt": 1797878502242,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i101"
+    }
+   }
+  },
+  {
+   "id": "evt_s6uggmysik",
+   "seq": 654,
+   "createdAt": 1797878526468,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i101"
+    }
+   }
+  },
+  {
+   "id": "evt_e2gj5bfkwy",
+   "seq": 655,
+   "createdAt": 1797878530316,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i102"
+    }
+   }
+  },
+  {
+   "id": "evt_ywiefvsd5t",
+   "seq": 658,
+   "createdAt": 1797878530321,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i102"
+    }
+   }
+  },
+  {
+   "id": "evt_wvzhkjdebg",
+   "seq": 659,
+   "createdAt": 1797878530321,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i103"
+    }
+   }
+  },
+  {
+   "id": "evt_ta35qt83u3",
+   "seq": 662,
+   "createdAt": 1797878530321,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i103"
+    }
+   }
+  },
+  {
+   "id": "evt_qdsheeq377",
+   "seq": 664,
+   "createdAt": 1797878531429,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i104"
+    }
+   }
+  },
+  {
+   "id": "evt_ckjdg9zru5",
+   "seq": 665,
+   "createdAt": 1797878534182,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i104"
+    }
+   }
+  },
+  {
+   "id": "evt_zta8w5zvcx",
+   "seq": 666,
+   "createdAt": 1797878537852,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i105"
+    }
+   }
+  },
+  {
+   "id": "evt_32bwm35x8i",
+   "seq": 669,
+   "createdAt": 1797878537862,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i105"
+    }
+   }
+  },
+  {
+   "id": "evt_c8ti7kd2cg",
+   "seq": 670,
+   "createdAt": 1797878537862,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i106"
+    }
+   }
+  },
+  {
+   "id": "evt_dsdgfesu9f",
+   "seq": 673,
+   "createdAt": 1797878537866,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i106"
+    }
+   }
+  },
+  {
+   "id": "evt_38irnmnfe3",
+   "seq": 675,
+   "createdAt": 1797878538747,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i107"
+    }
+   }
+  },
+  {
+   "id": "evt_gu7nn79gfi",
+   "seq": 676,
+   "createdAt": 1797878539071,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i107"
+    }
+   }
+  },
+  {
+   "id": "evt_jwx2s74wv5",
+   "seq": 678,
+   "createdAt": 1797878541707,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i108"
+    }
+   }
+  },
+  {
+   "id": "evt_x97fyb74f3",
+   "seq": 679,
+   "createdAt": 1797878542801,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i108"
+    }
+   }
+  },
+  {
+   "id": "evt_xcpwfd8q7c",
+   "seq": 680,
+   "createdAt": 1797878545257,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i109"
+    }
+   }
+  },
+  {
+   "id": "evt_hxwu642p2z",
+   "seq": 683,
+   "createdAt": 1797878545267,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i109"
+    }
+   }
+  },
+  {
+   "id": "evt_r2eizxpmvq",
+   "seq": 685,
+   "createdAt": 1797878550225,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i110"
+    }
+   }
+  },
+  {
+   "id": "evt_jsdk4xguej",
+   "seq": 686,
+   "createdAt": 1797878590820,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i110"
+    }
+   }
+  },
+  {
+   "id": "evt_2rehfy8hp8",
+   "seq": 687,
+   "createdAt": 1797878594683,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i111"
+    }
+   }
+  },
+  {
+   "id": "evt_9zx4ct79we",
+   "seq": 690,
+   "createdAt": 1797878594690,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i111"
+    }
+   }
+  },
+  {
+   "id": "evt_q4ymyajqhm",
+   "seq": 691,
+   "createdAt": 1797878594690,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i112"
+    }
+   }
+  },
+  {
+   "id": "evt_f67icdqgt6",
+   "seq": 694,
+   "createdAt": 1797878594690,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i112"
+    }
+   }
+  },
+  {
+   "id": "evt_9wphfqw4a4",
+   "seq": 696,
+   "createdAt": 1797878595198,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i113"
+    }
+   }
+  },
+  {
+   "id": "evt_uya5kgyzba",
+   "seq": 697,
+   "createdAt": 1797878615726,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i113"
+    }
+   }
+  },
+  {
+   "id": "evt_n3z8ji8wt4",
+   "seq": 698,
+   "createdAt": 1797878618672,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i114"
+    }
+   }
+  },
+  {
+   "id": "evt_a7hyv7ngch",
+   "seq": 712,
+   "createdAt": 1797878619982,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i114"
+    }
+   }
+  },
+  {
+   "id": "evt_9bgg7fmws6",
+   "seq": 713,
+   "createdAt": 1797878619982,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i115"
+    }
+   }
+  },
+  {
+   "id": "evt_u2n7zsdjey",
+   "seq": 716,
+   "createdAt": 1797878619989,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i115"
+    }
+   }
+  },
+  {
+   "id": "evt_j6tpzqjpif",
+   "seq": 718,
+   "createdAt": 1797878622944,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i116"
+    }
+   }
+  },
+  {
+   "id": "evt_uuwarentpp",
+   "seq": 719,
+   "createdAt": 1797878645396,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i116"
+    }
+   }
+  },
+  {
+   "id": "evt_dyw4k38xr9",
+   "seq": 720,
+   "createdAt": 1797878648360,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i117"
+    }
+   }
+  },
+  {
+   "id": "evt_sj9csqqiwa",
+   "seq": 733,
+   "createdAt": 1797878649927,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i117"
+    }
+   }
+  },
+  {
+   "id": "evt_ryj3z9nfqj",
+   "seq": 734,
+   "createdAt": 1797878649927,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i118"
+    }
+   }
+  },
+  {
+   "id": "evt_c8umzifxh7",
+   "seq": 737,
+   "createdAt": 1797878649935,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i118"
+    }
+   }
+  },
+  {
+   "id": "evt_2r875tejvt",
+   "seq": 739,
+   "createdAt": 1797878650666,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i119"
+    }
+   }
+  },
+  {
+   "id": "evt_f2nk4n5p4t",
+   "seq": 740,
+   "createdAt": 1797878651029,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i119"
+    }
+   }
+  },
+  {
+   "id": "evt_mhrer5az8u",
+   "seq": 741,
+   "createdAt": 1797878654051,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i120"
+    }
+   }
+  },
+  {
+   "id": "evt_89eyedrxx8",
+   "seq": 752,
+   "createdAt": 1797878655445,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i120"
+    }
+   }
+  },
+  {
+   "id": "evt_x3zfvkpem2",
+   "seq": 753,
+   "createdAt": 1797878655445,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i121"
+    }
+   }
+  },
+  {
+   "id": "evt_mw4dkawavf",
+   "seq": 756,
+   "createdAt": 1797878655445,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i121"
+    }
+   }
+  },
+  {
+   "id": "evt_hmrmcc62f5",
+   "seq": 758,
+   "createdAt": 1797878658701,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i122"
+    }
+   }
+  },
+  {
+   "id": "evt_bqzi3xjeru",
+   "seq": 760,
+   "createdAt": 1797878662017,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i123"
+    }
+   }
+  },
+  {
+   "id": "evt_dcbpu7ze9h",
+   "seq": 761,
+   "createdAt": 1797878662151,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i122"
+    }
+   }
+  },
+  {
+   "id": "evt_dg6nj672p5",
+   "seq": 762,
+   "createdAt": 1797878700197,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i123"
+    }
+   }
+  },
+  {
+   "id": "evt_e4ies87thd",
+   "seq": 763,
+   "createdAt": 1797878703188,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i124"
+    }
+   }
+  },
+  {
+   "id": "evt_rw3bjum7a2",
+   "seq": 772,
+   "createdAt": 1797878706823,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i124"
+    }
+   }
+  },
+  {
+   "id": "evt_5ne4uhjg4w",
+   "seq": 773,
+   "createdAt": 1797878706823,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i125"
+    }
+   }
+  },
+  {
+   "id": "evt_kgq5ph9rti",
+   "seq": 776,
+   "createdAt": 1797878706823,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i125"
+    }
+   }
+  },
+  {
+   "id": "evt_t9yk8nu5hz",
+   "seq": 778,
+   "createdAt": 1797878711234,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i126"
+    }
+   }
+  },
+  {
+   "id": "evt_p43hr3dt2m",
+   "seq": 779,
+   "createdAt": 1797878711732,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i126"
+    }
+   }
+  },
+  {
+   "id": "evt_rcx4tt82w7",
+   "seq": 781,
+   "createdAt": 1797878733901,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i127"
+    }
+   }
+  },
+  {
+   "id": "evt_ngdwnycdy9",
+   "seq": 782,
+   "createdAt": 1797878733941,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da268e6b90-i127"
+    }
+   }
+  },
+  {
+   "id": "evt_8pzafjd7kx",
+   "seq": 783,
+   "createdAt": 1797878741795,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i128"
+    }
+   }
+  },
+  {
+   "id": "evt_k448wuxhbj",
+   "seq": 871,
+   "createdAt": 1797878747049,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i128"
+    }
+   }
+  },
+  {
+   "id": "evt_mce59ndccu",
+   "seq": 874,
+   "createdAt": 1797878747092,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t1"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_cwn8fkf9ug",
+   "seq": 876,
+   "createdAt": 1797879727780,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_56wm89evti",
+    "execution": {
+     "model": "claude-opus-5-5",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_p9jf88bwi8",
+   "seq": 877,
+   "createdAt": 1797879727789,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t2"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_dj72k7ke8j",
+   "seq": 882,
+   "createdAt": 1797879729481,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t2"
+   },
+   "data": {
+    "item": {
+     "type": "toolCall",
+     "id": "da268e6b90-i129"
+    }
+   }
+  },
+  {
+   "id": "evt_btuvjkfeqn",
+   "seq": 883,
+   "createdAt": 1797879729481,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t2"
+   },
+   "data": {
+    "item": {
+     "type": "toolCall",
+     "id": "da268e6b90-i129"
+    }
+   }
+  },
+  {
+   "id": "evt_jnk65d6fgt",
+   "seq": 885,
+   "createdAt": 1797879736004,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t2"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i130"
+    }
+   }
+  },
+  {
+   "id": "evt_nkd6br62sr",
+   "seq": 886,
+   "createdAt": 1797879738275,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t2"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i130"
+    }
+   }
+  },
+  {
+   "id": "evt_3y64vy5kfj",
+   "seq": 888,
+   "createdAt": 1797879750384,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t2"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i131"
+    }
+   }
+  },
+  {
+   "id": "evt_ue47q7jqsa",
+   "seq": 891,
+   "createdAt": 1797879756479,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t2"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i131"
+    }
+   }
+  },
+  {
+   "id": "evt_squz57miqx",
+   "seq": 892,
+   "createdAt": 1797879758734,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t2"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i132"
+    }
+   }
+  },
+  {
+   "id": "evt_892hn6nh5d",
+   "seq": 895,
+   "createdAt": 1797879758741,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t2"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i132"
+    }
+   }
+  },
+  {
+   "id": "evt_r8gmfu9qzp",
+   "seq": 898,
+   "createdAt": 1797879758775,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t2"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_26mfrjbpdb",
+   "seq": 900,
+   "createdAt": 1797879788685,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_tm5anzq2ev",
+    "execution": {
+     "model": "claude-opus-5-5",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_g8zm3u7b7t",
+   "seq": 901,
+   "createdAt": 1797879788693,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_vs82zrywgs",
+   "seq": 905,
+   "createdAt": 1797879791357,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i133"
+    }
+   }
+  },
+  {
+   "id": "evt_5e7xvuvjuk",
+   "seq": 908,
+   "createdAt": 1797879791363,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i133"
+    }
+   }
+  },
+  {
+   "id": "evt_7jx5aiyrc2",
+   "seq": 910,
+   "createdAt": 1797879791791,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i134"
+    }
+   }
+  },
+  {
+   "id": "evt_bzjvr6pna6",
+   "seq": 911,
+   "createdAt": 1797879792604,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i134"
+    }
+   }
+  },
+  {
+   "id": "evt_x7gjeqrb8t",
+   "seq": 912,
+   "createdAt": 1797879794864,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i135"
+    }
+   }
+  },
+  {
+   "id": "evt_m35tw2qcb4",
+   "seq": 915,
+   "createdAt": 1797879794872,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i135"
+    }
+   }
+  },
+  {
+   "id": "evt_vyhruwtsnj",
+   "seq": 916,
+   "createdAt": 1797879794872,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i136"
+    }
+   }
+  },
+  {
+   "id": "evt_uyu9f35upk",
+   "seq": 919,
+   "createdAt": 1797879794872,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i136"
+    }
+   }
+  },
+  {
+   "id": "evt_c23y34sehg",
+   "seq": 921,
+   "createdAt": 1797879800073,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i137"
+    }
+   }
+  },
+  {
+   "id": "evt_jy7ipu4m3s",
+   "seq": 922,
+   "createdAt": 1797879801594,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_5u3qgd83bf",
+    "execution": {
+     "model": "claude-opus-5-5",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_7vvnqbaf69",
+   "seq": 924,
+   "createdAt": 1797879820060,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i137"
+    }
+   }
+  },
+  {
+   "id": "evt_ysxtqqjvrx",
+   "seq": 927,
+   "createdAt": 1797879823260,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i138"
+    }
+   }
+  },
+  {
+   "id": "evt_btqrtnv5rh",
+   "seq": 928,
+   "createdAt": 1797879825616,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i138"
+    }
+   }
+  },
+  {
+   "id": "evt_tufc8xt5yf",
+   "seq": 929,
+   "createdAt": 1797879828699,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i139"
+    }
+   }
+  },
+  {
+   "id": "evt_vvm2judeh4",
+   "seq": 932,
+   "createdAt": 1797879830014,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i139"
+    }
+   }
+  },
+  {
+   "id": "evt_fp4satsxy2",
+   "seq": 933,
+   "createdAt": 1797879830014,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i140"
+    }
+   }
+  },
+  {
+   "id": "evt_3bm6ptevmt",
+   "seq": 936,
+   "createdAt": 1797879830014,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da268e6b90-i140"
+    }
+   }
+  },
+  {
+   "id": "evt_xsj23ja2zr",
+   "seq": 938,
+   "createdAt": 1797879832977,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i141"
+    }
+   }
+  },
+  {
+   "id": "evt_9b5x2ja4bf",
+   "seq": 943,
+   "createdAt": 1797879849145,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da268e6b90-i141"
+    }
+   }
+  },
+  {
+   "id": "evt_cqc3ddsud5",
+   "seq": 944,
+   "createdAt": 1797879853999,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i142"
+    }
+   }
+  },
+  {
+   "id": "evt_pg6axupxjd",
+   "seq": 947,
+   "createdAt": 1797879854007,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da268e6b90-i142"
+    }
+   }
+  },
+  {
+   "id": "evt_tqms8ymhvv",
+   "seq": 950,
+   "createdAt": 1797879854041,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da268e6b90-t3"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_pgx6grut5a",
+   "seq": 952,
+   "createdAt": 1797879919708,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_cixzmpz9um",
+    "execution": {
+     "model": "claude-opus-5-5",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_22pjdywiyr",
+   "seq": 955,
+   "createdAt": 1797879920733,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da7b775e70-t1"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_zq5hb3ckkk",
+   "seq": 960,
+   "createdAt": 1797879923584,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da7b775e70-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da7b775e70-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_dx9ahnpif6",
+   "seq": 963,
+   "createdAt": 1797879923590,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da7b775e70-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da7b775e70-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_xfr5xjesn5",
+   "seq": 965,
+   "createdAt": 1797879923908,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da7b775e70-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da7b775e70-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_tmqjnpbjar",
+   "seq": 967,
+   "createdAt": 1797879926348,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da7b775e70-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da7b775e70-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_ten4g3jppc",
+   "seq": 969,
+   "createdAt": 1797879928519,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da7b775e70-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da7b775e70-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_n3yhw5v4r9",
+   "seq": 970,
+   "createdAt": 1797879929800,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da7b775e70-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da7b775e70-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_c5e6ybi7jj",
+   "seq": 971,
+   "createdAt": 1797879932624,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da7b775e70-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da7b775e70-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_cctnaqvcvv",
+   "seq": 974,
+   "createdAt": 1797879932849,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da7b775e70-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da7b775e70-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_7jm6k4bmx3",
+   "seq": 975,
+   "createdAt": 1797879932849,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da7b775e70-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da7b775e70-i5"
+    }
+   }
+  },
+  {
+   "id": "evt_jcaduewcfd",
+   "seq": 978,
+   "createdAt": 1797879932858,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da7b775e70-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da7b775e70-i5"
+    }
+   }
+  },
+  {
+   "id": "evt_6ekbxefxdw",
+   "seq": 981,
+   "createdAt": 1797879932891,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da7b775e70-t1"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_rvxzdfr7mb",
+   "seq": 983,
+   "createdAt": 1797880068823,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_2anad3qtnb",
+    "execution": {
+     "model": "claude-opus-5-5",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_hy2bhabnb3",
+   "seq": 986,
+   "createdAt": 1797880069483,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t1"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_gstyvtbj83",
+   "seq": 991,
+   "createdAt": 1797880073960,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da65430ea8-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_5k2ae968tj",
+   "seq": 994,
+   "createdAt": 1797880073971,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da65430ea8-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_rq6vd8bpc4",
+   "seq": 996,
+   "createdAt": 1797880074017,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da65430ea8-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_grd86i3aa2",
+   "seq": 998,
+   "createdAt": 1797880075861,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da65430ea8-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_pf4ggi8kmf",
+   "seq": 999,
+   "createdAt": 1797880078911,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da65430ea8-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_tatq4w2n2q",
+   "seq": 1002,
+   "createdAt": 1797880082177,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da65430ea8-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_cth7m8kmpy",
+   "seq": 1003,
+   "createdAt": 1797880082177,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da65430ea8-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_dnqahv67ph",
+   "seq": 1006,
+   "createdAt": 1797880082182,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da65430ea8-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_jvrfji2euk",
+   "seq": 1009,
+   "createdAt": 1797880082219,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t1"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_jausueixj4",
+   "seq": 1011,
+   "createdAt": 1797880125894,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_zfktqfszc2",
+    "execution": {
+     "model": "claude-opus-5-5",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_qyqtpr2twm",
+   "seq": 1012,
+   "createdAt": 1797880125902,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t2"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_gjjsmj3v3m",
+   "seq": 1016,
+   "createdAt": 1797880129224,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t2"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da65430ea8-i5"
+    }
+   }
+  },
+  {
+   "id": "evt_u8wmb8788g",
+   "seq": 1019,
+   "createdAt": 1797880129228,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t2"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da65430ea8-i5"
+    }
+   }
+  },
+  {
+   "id": "evt_ejfsiccv3t",
+   "seq": 1020,
+   "createdAt": 1797880129228,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t2"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da65430ea8-i6"
+    }
+   }
+  },
+  {
+   "id": "evt_ydmj9m2tf2",
+   "seq": 1062,
+   "createdAt": 1797880131825,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t2"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da65430ea8-i6"
+    }
+   }
+  },
+  {
+   "id": "evt_d426bqck8e",
+   "seq": 1065,
+   "createdAt": 1797880131867,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da65430ea8-t2"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_7yjccc98ry",
+   "seq": 1067,
+   "createdAt": 1797880154321,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_j5s6qf2sy3",
+    "execution": {
+     "model": "claude-opus-5-5",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_45uueuvfj6",
+   "seq": 1070,
+   "createdAt": 1797880155328,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daec8123fb-t1"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_g57dpwv3ba",
+   "seq": 1075,
+   "createdAt": 1797880158211,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daec8123fb-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "daec8123fb-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_2wy6s78gs8",
+   "seq": 1078,
+   "createdAt": 1797880158218,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daec8123fb-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "daec8123fb-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_25bjqymynr",
+   "seq": 1080,
+   "createdAt": 1797880158526,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daec8123fb-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "daec8123fb-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_44mxt8uzsc",
+   "seq": 1082,
+   "createdAt": 1797880161677,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daec8123fb-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "daec8123fb-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_46bu4gn6bb",
+   "seq": 1083,
+   "createdAt": 1797880166254,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daec8123fb-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "daec8123fb-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_ywbenpf7va",
+   "seq": 1086,
+   "createdAt": 1797880166259,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daec8123fb-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "daec8123fb-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_znayvyz7gs",
+   "seq": 1089,
+   "createdAt": 1797880166301,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daec8123fb-t1"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_8cpcyxwasa",
+   "seq": 1091,
+   "createdAt": 1797880884384,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_ihypqdzn5n",
+    "execution": {
+     "model": "claude-opus-5-5",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_x3kswe36cd",
+   "seq": 1094,
+   "createdAt": 1797880885093,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daf35f10ee-t1"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_52drvdiean",
+   "seq": 1099,
+   "createdAt": 1797880888618,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daf35f10ee-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "daf35f10ee-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_jpy6jgtb9t",
+   "seq": 1106,
+   "createdAt": 1797880889686,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daf35f10ee-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "daf35f10ee-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_7ct7rn4ujk",
+   "seq": 1107,
+   "createdAt": 1797880889686,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daf35f10ee-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "daf35f10ee-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_u3hr9gjf4p",
+   "seq": 1177,
+   "createdAt": 1797880894328,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daf35f10ee-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "daf35f10ee-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_mpdmr3dxpv",
+   "seq": 1181,
+   "createdAt": 1797880894371,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "daf35f10ee-t1"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_pxvs9jn8bq",
+   "seq": 1183,
+   "createdAt": 1797880932047,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_7frp5kdczc",
+    "execution": {
+     "model": "claude-opus-5-5",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_3ynxtgamgt",
+   "seq": 1186,
+   "createdAt": 1797880932964,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "dab933cb9b-t1"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_iscaesi7ay",
+   "seq": 1191,
+   "createdAt": 1797880935573,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "dab933cb9b-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "dab933cb9b-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_i6ugwmd78h",
+   "seq": 1194,
+   "createdAt": 1797880935575,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "dab933cb9b-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "dab933cb9b-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_xrstqnt3nk",
+   "seq": 1195,
+   "createdAt": 1797880935575,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "dab933cb9b-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "dab933cb9b-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_5chmfyh7u4",
+   "seq": 1227,
+   "createdAt": 1797880937698,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "dab933cb9b-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "dab933cb9b-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_n3wxxzafwm",
+   "seq": 1231,
+   "createdAt": 1797880937747,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "dab933cb9b-t1"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_2yrw34shjh",
+   "seq": 1233,
+   "createdAt": 1797881169836,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_sk7qw4r4w2",
+    "execution": {
+     "model": "claude-opus-5-5",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_kt6ssa8ehj",
+   "seq": 1236,
+   "createdAt": 1797881170492,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "dabb0cd4c4-t1"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_2xgv27iz3v",
+   "seq": 1241,
+   "createdAt": 1797881173471,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "dabb0cd4c4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "dabb0cd4c4-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_jdcfmgpz2y",
+   "seq": 1244,
+   "createdAt": 1797881173478,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "dabb0cd4c4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "dabb0cd4c4-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_jp9928u98y",
+   "seq": 1245,
+   "createdAt": 1797881173478,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "dabb0cd4c4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "dabb0cd4c4-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_gvdckfmne3",
+   "seq": 1280,
+   "createdAt": 1797881175720,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "dabb0cd4c4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "dabb0cd4c4-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_pksegv3y2b",
+   "seq": 1284,
+   "createdAt": 1797881175770,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "dabb0cd4c4-t1"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_gy9rfmpq9r",
+   "seq": 1286,
+   "createdAt": 1797881232936,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_k9czteh2mk",
+    "execution": {
+     "model": "claude-opus-5-5",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_pjcn48mcgu",
+   "seq": 1289,
+   "createdAt": 1797881233824,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da97a73179-t1"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_f54f7ftxim",
+   "seq": 1294,
+   "createdAt": 1797881238208,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da97a73179-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da97a73179-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_fcjq8yw8b8",
+   "seq": 1297,
+   "createdAt": 1797881238216,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da97a73179-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da97a73179-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_nhnryeefjt",
+   "seq": 1299,
+   "createdAt": 1797881242243,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da97a73179-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da97a73179-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_m39ffwupes",
+   "seq": 1300,
+   "createdAt": 1797881242282,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da97a73179-t1"
+   },
+   "data": {
+    "item": {
+     "type": "fileChange",
+     "id": "da97a73179-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_igy8zbddvs",
+   "seq": 1302,
+   "createdAt": 1797881243498,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da97a73179-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da97a73179-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_dap3yjimwg",
+   "seq": 1304,
+   "createdAt": 1797881245170,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da97a73179-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da97a73179-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_rdwwjfy6wx",
+   "seq": 1305,
+   "createdAt": 1797881249229,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da97a73179-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da97a73179-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_9j8jr6tn3g",
+   "seq": 1308,
+   "createdAt": 1797881249231,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da97a73179-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da97a73179-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_m5gsabaxta",
+   "seq": 1310,
+   "createdAt": 1797881249268,
+   "type": "thread/tokenUsage/updated",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da97a73179-t1"
+   },
+   "data": {
+    "tokenUsage": {
+     "last": {
+      "inputTokens": 4,
+      "cachedInputTokens": 499859,
+      "cacheReadInputTokens": 491386,
+      "cacheWriteInputTokens": 8473,
+      "outputTokens": 1154,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 501017
+     },
+     "total": {
+      "inputTokens": 4,
+      "cachedInputTokens": 499859,
+      "cacheReadInputTokens": 491386,
+      "cacheWriteInputTokens": 8473,
+      "outputTokens": 1154,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 501017
+     },
+     "modelContextWindow": 1000000,
+     "promptCacheTtlMs": 3600000
+    }
+   }
+  },
+  {
+   "id": "evt_9x4tcem5hr",
+   "seq": 1311,
+   "createdAt": 1797881249268,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da97a73179-t1"
+   },
+   "data": {
+    "status": "completed"
+   }
+  }
+ ]
+}

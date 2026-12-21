@@ -1,0 +1,1031 @@
+{
+ "providerId": "codex",
+ "threadId": "thr_fixture_codex_multi_turn",
+ "events": [
+  {
+   "id": "evt_9q3rfp478j",
+   "seq": 1,
+   "createdAt": 1797880061278,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_pq6fuh4mz3",
+    "execution": {
+     "model": "gpt-6.3-astra",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_q2evza6nnn",
+   "seq": 9,
+   "createdAt": 1797880063003,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_zxh9haukyv",
+   "seq": 11,
+   "createdAt": 1797880066560,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da0afe27d7-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_p8hyfkbdxm",
+   "seq": 14,
+   "createdAt": 1797880067315,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da0afe27d7-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_ut9afj86ii",
+   "seq": 15,
+   "createdAt": 1797880068934,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da0afe27d7-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_2nxrcbgppy",
+   "seq": 17,
+   "createdAt": 1797880069002,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da0afe27d7-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_zwsqmyf23z",
+   "seq": 21,
+   "createdAt": 1797880076182,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da0afe27d7-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_gzqt8jmbx5",
+   "seq": 24,
+   "createdAt": 1797880078389,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da0afe27d7-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_w9kr7x3i4h",
+   "seq": 28,
+   "createdAt": 1797880079599,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da0afe27d7-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_iaeb4es5in",
+   "seq": 29,
+   "createdAt": 1797880080213,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da0afe27d7-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_ahtusg5ipd",
+   "seq": 30,
+   "createdAt": 1797880082030,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da0afe27d7-i5"
+    }
+   }
+  },
+  {
+   "id": "evt_ymfznqba2t",
+   "seq": 33,
+   "createdAt": 1797880082096,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da0afe27d7-i5"
+    }
+   }
+  },
+  {
+   "id": "evt_xdhh8hk3bt",
+   "seq": 37,
+   "createdAt": 1797880083481,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da0afe27d7-i6"
+    }
+   }
+  },
+  {
+   "id": "evt_9z4hy9q73i",
+   "seq": 38,
+   "createdAt": 1797880083866,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da0afe27d7-i6"
+    }
+   }
+  },
+  {
+   "id": "evt_u7j9fiym9u",
+   "seq": 39,
+   "createdAt": 1797880086966,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da0afe27d7-i7"
+    }
+   }
+  },
+  {
+   "id": "evt_2nmkc8qzkv",
+   "seq": 43,
+   "createdAt": 1797880087135,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da0afe27d7-i7"
+    }
+   }
+  },
+  {
+   "id": "evt_gpiavb7t9e",
+   "seq": 47,
+   "createdAt": 1797880089840,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da0afe27d7-i8"
+    }
+   }
+  },
+  {
+   "id": "evt_mdhqxr6ckt",
+   "seq": 62,
+   "createdAt": 1797880092586,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da0afe27d7-i8"
+    }
+   }
+  },
+  {
+   "id": "evt_fndvuyj9eu",
+   "seq": 67,
+   "createdAt": 1797880092611,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t1"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_fwdf3kzenp",
+   "seq": 68,
+   "createdAt": 1797880120556,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_28m6qpgnhu",
+    "execution": {
+     "model": "gpt-6.3-astra",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_gtwzvjvrkv",
+   "seq": 69,
+   "createdAt": 1797880120574,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t2"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_kdqvvdgu6w",
+   "seq": 71,
+   "createdAt": 1797880124006,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t2"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da0afe27d7-i9"
+    }
+   }
+  },
+  {
+   "id": "evt_gm3heizhmr",
+   "seq": 77,
+   "createdAt": 1797880125117,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t2"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da0afe27d7-i9"
+    }
+   }
+  },
+  {
+   "id": "evt_9zhyu2muiv",
+   "seq": 78,
+   "createdAt": 1797880131102,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t2"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da0afe27d7-i10"
+    }
+   }
+  },
+  {
+   "id": "evt_kahbtn4nzz",
+   "seq": 81,
+   "createdAt": 1797880133437,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t2"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da0afe27d7-i10"
+    }
+   }
+  },
+  {
+   "id": "evt_7ip3h9wdv5",
+   "seq": 85,
+   "createdAt": 1797880135243,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t2"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da0afe27d7-i11"
+    }
+   }
+  },
+  {
+   "id": "evt_bw5csvy475",
+   "seq": 90,
+   "createdAt": 1797880136286,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t2"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da0afe27d7-i11"
+    }
+   }
+  },
+  {
+   "id": "evt_tfezu34q7u",
+   "seq": 95,
+   "createdAt": 1797880136303,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da0afe27d7-t2"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_hjdqzam9kf",
+   "seq": 96,
+   "createdAt": 1797880875742,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_nrhjvneifj",
+    "execution": {
+     "model": "gpt-6.3-astra",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_9sdpkehry9",
+   "seq": 103,
+   "createdAt": 1797880876700,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_i7jstrutgz",
+   "seq": 105,
+   "createdAt": 1797880879479,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da4b55ebf4-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_4n296rnnbx",
+   "seq": 109,
+   "createdAt": 1797880880002,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da4b55ebf4-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_wi4thatpet",
+   "seq": 110,
+   "createdAt": 1797880881381,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da4b55ebf4-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_r7yi2jh5gk",
+   "seq": 111,
+   "createdAt": 1797880881381,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da4b55ebf4-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_3brz6cwwga",
+   "seq": 115,
+   "createdAt": 1797880885452,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da4b55ebf4-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_effxubfan7",
+   "seq": 116,
+   "createdAt": 1797880885454,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da4b55ebf4-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_ypt7equdvs",
+   "seq": 120,
+   "createdAt": 1797880888851,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da4b55ebf4-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_p5icg2rhmy",
+   "seq": 121,
+   "createdAt": 1797880888851,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da4b55ebf4-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_ruuxu5j3rk",
+   "seq": 125,
+   "createdAt": 1797880891165,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da4b55ebf4-i5"
+    }
+   }
+  },
+  {
+   "id": "evt_anev82xm56",
+   "seq": 126,
+   "createdAt": 1797880891446,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da4b55ebf4-i5"
+    }
+   }
+  },
+  {
+   "id": "evt_4iv7jz336j",
+   "seq": 127,
+   "createdAt": 1797880897200,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da4b55ebf4-i6"
+    }
+   }
+  },
+  {
+   "id": "evt_fezwebrs3x",
+   "seq": 130,
+   "createdAt": 1797880900119,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da4b55ebf4-i6"
+    }
+   }
+  },
+  {
+   "id": "evt_tzmtz4gp7m",
+   "seq": 134,
+   "createdAt": 1797880901233,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da4b55ebf4-i7"
+    }
+   }
+  },
+  {
+   "id": "evt_wrktxx3nuy",
+   "seq": 135,
+   "createdAt": 1797880901466,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da4b55ebf4-i7"
+    }
+   }
+  },
+  {
+   "id": "evt_dq8c339jvc",
+   "seq": 136,
+   "createdAt": 1797880902562,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da4b55ebf4-i8"
+    }
+   }
+  },
+  {
+   "id": "evt_9zpfe9sh5q",
+   "seq": 138,
+   "createdAt": 1797880902929,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da4b55ebf4-i8"
+    }
+   }
+  },
+  {
+   "id": "evt_tc84xjmah6",
+   "seq": 142,
+   "createdAt": 1797880904444,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da4b55ebf4-i9"
+    }
+   }
+  },
+  {
+   "id": "evt_4czrhwmx6g",
+   "seq": 143,
+   "createdAt": 1797880904710,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "reasoning",
+     "id": "da4b55ebf4-i9"
+    }
+   }
+  },
+  {
+   "id": "evt_pzgasrq8n7",
+   "seq": 144,
+   "createdAt": 1797880904750,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da4b55ebf4-i10"
+    }
+   }
+  },
+  {
+   "id": "evt_3tictd4e7u",
+   "seq": 146,
+   "createdAt": 1797880904750,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da4b55ebf4-i10"
+    }
+   }
+  },
+  {
+   "id": "evt_urf23gihp3",
+   "seq": 151,
+   "createdAt": 1797880904773,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da4b55ebf4-t1"
+   },
+   "data": {
+    "status": "completed"
+   }
+  },
+  {
+   "id": "evt_pwv4nm3q64",
+   "seq": 152,
+   "createdAt": 1797881163025,
+   "type": "client/turn/requested",
+   "scope": {
+    "kind": "thread"
+   },
+   "data": {
+    "requestId": "creq_izw28dm4f4",
+    "execution": {
+     "model": "gpt-6.3-astra",
+     "serviceTier": "default"
+    }
+   }
+  },
+  {
+   "id": "evt_udxskmtdfd",
+   "seq": 158,
+   "createdAt": 1797881163484,
+   "type": "turn/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {}
+  },
+  {
+   "id": "evt_svkydnzt6v",
+   "seq": 161,
+   "createdAt": 1797881166444,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da29825c74-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_i6w9ei9btn",
+   "seq": 168,
+   "createdAt": 1797881167311,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da29825c74-i1"
+    }
+   }
+  },
+  {
+   "id": "evt_5zz6j2mb93",
+   "seq": 169,
+   "createdAt": 1797881169963,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da29825c74-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_ih2tr5z9vz",
+   "seq": 172,
+   "createdAt": 1797881170061,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da29825c74-i2"
+    }
+   }
+  },
+  {
+   "id": "evt_m938gamezu",
+   "seq": 176,
+   "createdAt": 1797881179118,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da29825c74-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_9srejfnvsv",
+   "seq": 181,
+   "createdAt": 1797881179764,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da29825c74-i3"
+    }
+   }
+  },
+  {
+   "id": "evt_cmkwix9gh6",
+   "seq": 185,
+   "createdAt": 1797881183329,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da29825c74-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_q8gz5vyhuu",
+   "seq": 187,
+   "createdAt": 1797881183611,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {
+    "item": {
+     "type": "commandExecution",
+     "id": "da29825c74-i4"
+    }
+   }
+  },
+  {
+   "id": "evt_2infh727y5",
+   "seq": 191,
+   "createdAt": 1797881184856,
+   "type": "item/started",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da29825c74-i5"
+    }
+   }
+  },
+  {
+   "id": "evt_rh7adjsjtq",
+   "seq": 198,
+   "createdAt": 1797881186020,
+   "type": "item/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {
+    "item": {
+     "type": "agentMessage",
+     "id": "da29825c74-i5"
+    }
+   }
+  },
+  {
+   "id": "evt_xwuvcumcnm",
+   "seq": 199,
+   "createdAt": 1797881186038,
+   "type": "thread/tokenUsage/updated",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {
+    "tokenUsage": {
+     "last": {
+      "inputTokens": 44163,
+      "cachedInputTokens": 43881,
+      "cacheReadInputTokens": 43881,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 68,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 44231
+     },
+     "total": {
+      "inputTokens": 560424,
+      "cachedInputTokens": 516213,
+      "cacheReadInputTokens": 516213,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 2676,
+      "reasoningOutputTokens": 50,
+      "totalTokens": 563100
+     },
+     "modelContextWindow": 258400
+    }
+   }
+  },
+  {
+   "id": "evt_9w7f2gzeq6",
+   "seq": 203,
+   "createdAt": 1797881186038,
+   "type": "turn/completed",
+   "scope": {
+    "kind": "turn",
+    "turnId": "da29825c74-t1"
+   },
+   "data": {
+    "status": "completed"
+   }
+  }
+ ]
+}

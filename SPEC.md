@@ -46,7 +46,7 @@ Each event has `{ id, seq, createdAt (ms), type, scope, data }`.
 | `thread/tokenUsage/updated` | `tokenUsage.last` / `.total`: `inputTokens`, `cachedInputTokens`, `cacheReadInputTokens?`, `cacheWriteInputTokens?`, `outputTokens`. Also `modelContextWindow` and `promptCacheTtlMs?`. Claude Code and Codex emit it once near the end of each turn. |
 | `client/turn/requested` | The turn's `model` and `serviceTier` (for example `"default"`). |
 | `turn/started`, `turn/completed` | Turn boundaries. |
-| `item/started` (agent message or reasoning) | Approximates when the final model request started (see §5.2). |
+| `item/completed` (tool-ish items) | A tool result went back to the model, so a new request starts (see §5.2). |
 | `thread/compacted`, `thread/context/cleared` | The old cache prefix is gone. |
 
 Other inputs:
@@ -126,16 +126,30 @@ at reduced emphasis. There is no animation besides the subtle pulse in
 ### 5.2 Expiry anchor
 
 `expiresAt = lastRequestStartAt + ttl`. bb doesn't record when each API
-request starts, so the plugin estimates it as the `createdAt` of the first
-`item/started` (agent message or reasoning) after the last tool result in
-the final turn. That item marks when the last model response began
-streaming: the request start plus time to first token. If no such item is
-found, it falls back to the `createdAt` of the `thread/tokenUsage/updated`
-event.
+request starts, so the plugin estimates the start of the final turn's last
+request as the later of:
 
-The fallback can overestimate the remaining time by up to the length of the
-final generation. The popover says "≈". Unit tests cover the estimate with
-captured event fixtures.
+- the turn's `turn/started` (the first request starts with the turn), and
+- the `createdAt` of the last tool-ish `item/completed` in that turn (any item
+  other than agent message, reasoning, user message, plan or compaction):
+  the tool result goes back to the model in a new request right away.
+
+So a turn without tools anchors at `turn/started`. Items from subagents
+(`parentToolCallId`) are ignored. If neither event of the final turn is in
+view (the usage event is scoped to another turn, or a backfill stopped mid-turn
+before any tool), it falls back to the `createdAt` of the
+`thread/tokenUsage/updated` event and sets `anchorIsFallback`.
+
+Why not the first agent-message or reasoning `item/started` after the last
+tool (the v1 draft rule): Claude Code's bridge emits whole items, so its
+`item/started` lands with the completed block, at about the end of generation.
+On a captured Claude Code thread it trailed the tool completion by ~4 s, and a
+long generation would trail by minutes. Codex streams items, but the rule
+above works for both. The estimate can still run slightly early (tool
+completion is recorded a moment before the request is sent), which errs toward
+expiring sooner. The fallback can overestimate the remaining time by up to the
+length of the final turn, so the popover says "≈" for it. Unit tests cover the
+estimate with captured event fixtures.
 
 ### 5.3 State derivation (pure function, unit-tested)
 
