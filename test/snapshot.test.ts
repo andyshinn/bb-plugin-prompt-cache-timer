@@ -30,12 +30,13 @@ const usage = (seq: number, createdAt: number, ttl?: number, turnId = "t1"): Thr
     },
   },
 });
+// `extra` goes on the item, where the SDK puts item/completed's parentToolCallId.
 const item = (seq: number, createdAt: number, type: string, turnId = "t1", extra: object = {}): ThreadEvent => ({
   seq,
   createdAt,
   type: "item/completed",
   scope: turn(turnId),
-  data: { item: { type, id: `i${seq}` }, ...extra },
+  data: { item: { type, id: `i${seq}`, ...extra } },
 });
 const turnStarted = (seq: number, createdAt: number, turnId = "t1"): ThreadEvent => ({
   seq,

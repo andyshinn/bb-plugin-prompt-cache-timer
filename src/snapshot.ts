@@ -68,8 +68,10 @@ const requestedSchema = z.object({
     serviceTier: z.string().min(1).max(100).nullish(),
   }),
 });
+// The SDK puts `parentToolCallId` on the item for item/completed; accept the
+// envelope-level field too, which other item events use.
 const itemSchema = z.object({
-  item: z.object({ type: z.string() }),
+  item: z.object({ type: z.string(), parentToolCallId: z.string().optional() }),
   parentToolCallId: z.string().optional(),
 });
 
@@ -155,7 +157,7 @@ export function foldEvents(
         break;
       case "item/completed": {
         const parsed = itemSchema.safeParse(event.data);
-        if (!parsed.success || parsed.data.parentToolCallId) break; // subagent items aren't the main cache
+        if (!parsed.success || parsed.data.item.parentToolCallId || parsed.data.parentToolCallId) break; // subagent items aren't the main cache
         if (turnId !== null && turnId !== tracker.turnId) tracker = freshTracker(turnId, tracker);
         // A tool result goes back to the model in a new request that starts now.
         if (!NON_TOOL_ITEM_TYPES.has(parsed.data.item.type)) tracker.lastToolDoneAt = at;

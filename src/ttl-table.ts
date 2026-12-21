@@ -17,7 +17,7 @@ export const MAX_TTL_MS = 7 * 24 * HOUR;
 
 /** `"5m" | "30m" | "1h" | "12h" | "24h"` or a positive integer of ms. */
 export function parseTtl(value: unknown): number | null {
-  if (typeof value === "string" && value in NAMED_TTLS) return NAMED_TTLS[value]!;
+  if (typeof value === "string" && Object.hasOwn(NAMED_TTLS, value)) return NAMED_TTLS[value]!;
   if (typeof value === "number" && Number.isInteger(value) && value > 0 && value <= MAX_TTL_MS) {
     return value;
   }

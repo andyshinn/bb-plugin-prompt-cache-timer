@@ -21,6 +21,10 @@ const MAX_BACKFILL_PAGES = 5;
 const CONCURRENCY = 8;
 const METADATA_BATCH = 200;
 const FAILURE_BACKOFF_MS = 60_000;
+/** Delay before continuing a forward catch-up that hit MAX_FORWARD_PAGES. */
+const CONTINUE_DELAY_MS = 1_000;
+/** Background retries after failures before waiting for the next event or read. */
+const MAX_RETRIES = 5;
 
 const snapshotKey = (threadId: string) => `snap:${threadId}`;
 
@@ -50,10 +54,38 @@ export default async function plugin(bb: BbPluginApi) {
   const synced = new Set<string>();
   /** Recent failures, so a sidebar full of broken ids doesn't hammer the SDK. */
   const failedAt = new Map<string, number>();
+  /** Pending background re-syncs (failure retry or catch-up continuation). */
+  const retryTimers = new Map<string, ReturnType<typeof setTimeout>>();
+  const retryCounts = new Map<string, number>();
   let disposed = false;
   bb.onDispose(() => {
     disposed = true;
+    for (const timer of retryTimers.values()) clearTimeout(timer);
+    retryTimers.clear();
   });
+
+  /**
+   * Re-sync a thread later without waiting for another event, so an idle
+   * thread recovers from a failed or capped sync. Failure retries are
+   * bounded by MAX_RETRIES; catch-up continuations always make progress.
+   */
+  function scheduleResync(threadId: string, delayMs: number, countsAsRetry: boolean): void {
+    if (disposed || retryTimers.has(threadId)) return;
+    const count = (retryCounts.get(threadId) ?? 0) + (countsAsRetry ? 1 : 0);
+    if (count > MAX_RETRIES) {
+      bb.log.warn(`sync ${threadId}: giving up background retries until the next event or read`);
+      retryCounts.delete(threadId);
+      return;
+    }
+    retryCounts.set(threadId, count);
+    const timer = setTimeout(() => {
+      retryTimers.delete(threadId);
+      failedAt.delete(threadId);
+      void sync(threadId, null);
+    }, delayMs);
+    timer.unref?.();
+    retryTimers.set(threadId, timer);
+  }
 
   function exclusive<T>(threadId: string, fn: () => Promise<T>): Promise<T> {
     const prev = chains.get(threadId) ?? Promise.resolve();
@@ -100,15 +132,23 @@ export default async function plugin(bb: BbPluginApi) {
       try {
         const stored = (await bb.storage.kv.get<StoredSnapshot>(snapshotKey(threadId))) ?? null;
         let next: StoredSnapshot;
+        let caughtUp = true;
         if (!stored || typeof stored.lastSeq !== "number") {
           next = await backfill(threadId, providerId);
         } else {
           next = stored;
+          caughtUp = false;
           for (let page = 0; page < MAX_FORWARD_PAGES; page++) {
             const rows = await listEvents({ threadId, order: "asc", afterSeq: next.lastSeq });
-            if (rows.length === 0) break;
+            if (rows.length === 0) {
+              caughtUp = true;
+              break;
+            }
             next = foldEvents(next, threadId, providerId ?? stored.providerId, rows);
-            if (rows.length < PAGE) break;
+            if (rows.length < PAGE) {
+              caughtUp = true;
+              break;
+            }
           }
           if (providerId && next.providerId !== providerId) next = { ...next, providerId };
         }
@@ -116,12 +156,24 @@ export default async function plugin(bb: BbPluginApi) {
           await bb.storage.kv.set(snapshotKey(threadId), next);
           bb.rpc.experimental_invalidate([threadTag(threadId)]);
         }
-        synced.add(threadId);
         failedAt.delete(threadId);
+        if (caughtUp) {
+          synced.add(threadId);
+          retryCounts.delete(threadId);
+        } else {
+          // Hit the page cap: serve the partial fold, keep reads on the sync
+          // path, and continue in the background.
+          synced.delete(threadId);
+          scheduleResync(threadId, CONTINUE_DELAY_MS, false);
+        }
         return next;
       } catch (error) {
+        // Drop `synced` so reads take the recovery path, and retry in the
+        // background so an idle thread recovers without another event.
+        synced.delete(threadId);
         failedAt.set(threadId, Date.now());
         bb.log.warn(`sync ${threadId} failed: ${errMessage(error)}`);
+        scheduleResync(threadId, FAILURE_BACKOFF_MS, true);
         return null;
       }
     });
@@ -175,6 +227,9 @@ export default async function plugin(bb: BbPluginApi) {
     void exclusive(thread.id, async () => {
       synced.delete(thread.id);
       failedAt.delete(thread.id);
+      clearTimeout(retryTimers.get(thread.id));
+      retryTimers.delete(thread.id);
+      retryCounts.delete(thread.id);
       await bb.storage.kv.delete(snapshotKey(thread.id));
       bb.rpc.experimental_invalidate([threadTag(thread.id)]);
     }).catch((error) => bb.log.warn(`delete ${thread.id} failed: ${errMessage(error)}`));

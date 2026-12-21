@@ -74,6 +74,9 @@ test("formatting", () => {
   assert.equal(formatRemaining(-5), "0:00");
   assert.equal(formatTtl(HOUR), "1h");
   assert.equal(formatTtl(5 * MINUTE), "5m");
+  assert.equal(formatTtl(15_000), "15s");
+  assert.equal(formatTtl(90 * MINUTE), "1h 30m");
+  assert.equal(formatTtl(2 * MINUTE + 30_000), "2m 30s");
 });
 
 test("ttl table parsing and globs", () => {
@@ -86,6 +89,9 @@ test("ttl table parsing and globs", () => {
   assert.equal(parseTtlTable("").ok, true);
   assert.equal(parseTtlTable("{").ok, false);
   assert.equal(parseTtlTable('[{"provider":"x","ttl":"2h"}]').ok, false);
+  for (const inherited of ["constructor", "toString", "__proto__", "hasOwnProperty"]) {
+    assert.equal(parseTtlTable(`[{"provider":"x","ttl":"${inherited}"}]`).ok, false, inherited);
+  }
 });
 
 test("readSettings ignores bad values", () => {
