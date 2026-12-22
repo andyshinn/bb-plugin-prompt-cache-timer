@@ -156,6 +156,7 @@ estimate with captured event fixtures.
 Input: the thread status, the latest usage event, the anchor, any
 reset events after it, the resolved TTL, and `now`.
 
+- No snapshot, or no TTL from any source: `unknown`, even while running.
 - Running or pending thread: `active`.
 - A reset event after the last usage: `reset`.
 - The last usage had `cacheRead + cacheWrite == 0` and `cachedInputTokens == 0`: `none`.

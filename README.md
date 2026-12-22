@@ -39,7 +39,7 @@ upper bound.
 ```json
 [
   { "provider": "codex", "model": "gpt-6*", "ttl": "30m" },
-  { "provider": "acp", "ttl": "5m" }
+  { "provider": "acp-opencode", "ttl": "5m" }
 ]
 ```
 

@@ -66,7 +66,8 @@ export function createTicker(timers: TickerTimers = defaultTimers): Ticker {
   }
 
   return {
-    now: () => now,
+    // A subscriber can mount while the ticker is stopped or between slow ticks.
+    now: () => (timers.now() - now >= 1000 ? (now = timers.now()) : now),
     subscribe(subscriber) {
       subscribers.add(subscriber);
       schedule();

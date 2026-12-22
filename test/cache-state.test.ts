@@ -49,6 +49,15 @@ test("deriveState transitions", () => {
   assert.equal(derive({ snapshot: { ...base, providerId: "acp", reportedTtlMs: null } }).kind, "unknown");
 });
 
+test("providers without a TTL show nothing in any state (OpenCode, ACP)", () => {
+  const acp = { ...base, providerId: "acp-opencode", reportedTtlMs: null };
+  const zero = { inputTokens: 9, cachedInputTokens: 0, outputTokens: 1 };
+  assert.equal(derive({ snapshot: null, isRunning: true }).kind, "unknown");
+  assert.equal(derive({ snapshot: acp, isRunning: true }).kind, "unknown");
+  assert.equal(derive({ snapshot: { ...acp, resetAt: acp.usageAt! + 1 } }).kind, "unknown");
+  assert.equal(derive({ snapshot: { ...acp, lastUsage: zero } }).kind, "unknown");
+});
+
 test("warn threshold uses the larger of percent and seconds", () => {
   assert.equal(warnThresholdMs(5 * MINUTE, 20, 60), 60_000);
   assert.equal(warnThresholdMs(HOUR, 20, 60), 12 * MINUTE);

@@ -250,3 +250,15 @@ test("toPublicSnapshot strips fold state", () => {
   assert.ok(s.pending);
   assert.equal("pending" in toPublicSnapshot(s), false);
 });
+
+test("a new Claude thread shows active on its first turn, before any usage", () => {
+  const state = deriveState({
+    snapshot: toPublicSnapshot(foldEvents(null, "thr_new", "claude-code", [])),
+    isRunning: true,
+    override: "auto",
+    userTable: [],
+    settings: { warnPercent: 20, warnMinSeconds: 60, showEstimates: true },
+    now: 0,
+  });
+  assert.equal(state.kind, "active");
+});
