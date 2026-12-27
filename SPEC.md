@@ -196,6 +196,7 @@ survive reloads without re-paging history.
 | `warnMinSeconds` | number 0–3600 | 60 | Minimum lead time for `expiring` |
 | `showEstimates` | boolean | true | Show table-derived (`~`) timers. Off means only reported or overridden TTLs. |
 | `ttlTable` | string (multiline JSON) | `[]` | Rows of `{ provider, model?, ttl: "5m" \| "30m" \| "1h" \| "12h" \| "24h" \| <ms> }`. Validated with a Zod `experimental_schema`. Checked before the built-in table. |
+| `keepWarmLogDir` | string | `""` | Folder with `<session id>.jsonl` logs of requests that refreshed a Claude Code cache outside bb, in transcript shape. The countdown starts from the newest one that read the cache, when it is later than the last turn. Looked at every 30 s. |
 
 ## 7. Package layout
 

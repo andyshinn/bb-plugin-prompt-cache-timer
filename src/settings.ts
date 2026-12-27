@@ -66,6 +66,11 @@ export const settingsDescriptors = {
     ),
     default: DEFAULT_SETTINGS.ttlTable,
   },
+  keepWarmLogDir: {
+    type: "string",
+    label: "Folder with <session id>.jsonl logs of requests that kept a Claude Code cache warm outside bb (empty: off)",
+    default: "",
+  },
 } as const;
 
 /** Read settings values from untrusted input (the app's `useSettings().values`), falling back to defaults. */
