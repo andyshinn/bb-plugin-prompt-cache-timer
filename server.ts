@@ -2,6 +2,7 @@
 // snapshots, stores them in kv, and serves them over the keyed RPC.
 import type { BbPluginApi } from "@get-bb/plugin-sdk";
 import { rpcContract, threadTag, ttlOverrideSchema, type ThreadCacheRow } from "./src/contract.ts";
+import { readKeepWarmLog, withKeepWarm } from "./src/keep-warm.ts";
 import { settingsDescriptors } from "./src/settings.ts";
 import {
   foldEvents,
@@ -23,6 +24,8 @@ const METADATA_BATCH = 200;
 const FAILURE_BACKOFF_MS = 60_000;
 /** Delay before continuing a forward catch-up that hit MAX_FORWARD_PAGES. */
 const CONTINUE_DELAY_MS = 1_000;
+/** How often the keep-warm logs of threads on screen are looked at. */
+const KEEP_WARM_POLL_MS = 30_000;
 /** Background retries after failures before waiting for the next event or read. */
 const MAX_RETRIES = 5;
 
@@ -45,7 +48,7 @@ async function mapLimit<T, R>(items: readonly T[], limit: number, fn: (item: T) 
 const errMessage = (error: unknown) => (error instanceof Error ? error.message : String(error));
 
 export default async function plugin(bb: BbPluginApi) {
-  bb.settings.define(settingsDescriptors);
+  const settings = bb.settings.define(settingsDescriptors);
 
   const types = [...SNAPSHOT_EVENT_TYPES] as [typeof SNAPSHOT_EVENT_TYPES[number], ...typeof SNAPSHOT_EVENT_TYPES[number][]];
   /** Tail of each thread's work chain; serializes reads and writes per thread. */
@@ -62,6 +65,7 @@ export default async function plugin(bb: BbPluginApi) {
     disposed = true;
     for (const timer of retryTimers.values()) clearTimeout(timer);
     retryTimers.clear();
+    clearInterval(keepWarmTimer);
   });
 
   /**
@@ -192,6 +196,49 @@ export default async function plugin(bb: BbPluginApi) {
     return sync(threadId, null);
   }
 
+  /** Session id per thread, forgotten on every thread event. */
+  const sessions = new Map<string, string | null>();
+  /** Last logged cache read per thread that was served to the app. */
+  const warmReads = new Map<string, number | null>();
+
+  async function sessionOf(threadId: string): Promise<string | null> {
+    const known = sessions.get(threadId);
+    if (known !== undefined) return known;
+    const [row] = (await bb.sdk.threads.events.list({
+      threadId, types: ["turn/completed"], order: "desc", limit: 1,
+    })) as unknown as ThreadEvent[];
+    const id = (row?.data as { providerThreadId?: unknown } | undefined)?.providerThreadId;
+    const session = typeof id === "string" ? id : null;
+    sessions.set(threadId, session);
+    return session;
+  }
+
+  async function keptWarmAt(threadId: string): Promise<number | null> {
+    const { keepWarmLogDir } = await settings.get();
+    if (!keepWarmLogDir) return null;
+    const session = await sessionOf(threadId);
+    return session ? readKeepWarmLog(keepWarmLogDir, session) : null;
+  }
+
+  async function readWarmSnapshot(threadId: string): Promise<StoredSnapshot | null> {
+    const snapshot = await readSnapshot(threadId);
+    if (snapshot?.providerId !== "claude-code") return snapshot;
+    const warmAt = await keptWarmAt(threadId).catch(() => null);
+    warmReads.set(threadId, warmAt);
+    return withKeepWarm(snapshot, warmAt);
+  }
+
+  // These requests raise no thread event, so look for them.
+  const keepWarmTimer = setInterval(() => {
+    void mapLimit([...warmReads], CONCURRENCY, async ([threadId, served]) => {
+      const warmAt = await keptWarmAt(threadId).catch(() => served);
+      if (disposed || warmAt === served) return;
+      warmReads.set(threadId, warmAt);
+      bb.rpc.experimental_invalidate([threadTag(threadId)]);
+    });
+  }, KEEP_WARM_POLL_MS);
+  keepWarmTimer.unref?.();
+
   const parseOverride = (metadata: unknown): TtlOverride => {
     const value = metadata && typeof metadata === "object" ? (metadata as Record<string, unknown>).ttlOverride : undefined;
     const parsed = ttlOverrideSchema.safeParse(value);
@@ -220,12 +267,15 @@ export default async function plugin(bb: BbPluginApi) {
   }
 
   bb.events.on("experimental_thread.events", ({ thread }) => {
+    sessions.delete(thread.id);
     void sync(thread.id, thread.providerId ?? null);
   });
 
   bb.events.on("thread.deleted", ({ thread }) => {
     void exclusive(thread.id, async () => {
       synced.delete(thread.id);
+      sessions.delete(thread.id);
+      warmReads.delete(thread.id);
       failedAt.delete(thread.id);
       clearTimeout(retryTimers.get(thread.id));
       retryTimers.delete(thread.id);
@@ -239,7 +289,7 @@ export default async function plugin(bb: BbPluginApi) {
     async threadCache({ keys }) {
       const ids = [...new Set(keys)];
       const [snapshots, overrides] = await Promise.all([
-        mapLimit(ids, CONCURRENCY, (id) => readSnapshot(id).catch(() => null)),
+        mapLimit(ids, CONCURRENCY, (id) => readWarmSnapshot(id).catch(() => null)),
         readOverrides(ids),
       ]);
       const serverNow = Date.now();
