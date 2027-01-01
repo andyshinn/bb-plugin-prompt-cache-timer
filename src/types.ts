@@ -50,15 +50,8 @@ export interface ResolvedTtl {
   note?: string;
 }
 
-export type CacheStateKind =
-  | "active"
-  | "warm"
-  | "expiring"
-  | "expired"
-  | "reset"
-  | "none"
-  | "unknown"
-  | "hidden";
+export const CACHE_STATE_KINDS = ["active", "warm", "expiring", "expired", "reset", "none", "unknown", "hidden"] as const;
+export type CacheStateKind = (typeof CACHE_STATE_KINDS)[number];
 
 export interface CacheState {
   kind: CacheStateKind;
