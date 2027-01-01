@@ -67,6 +67,7 @@ function options({ scenarios = { thr_1: "warm" }, overrides = {}, settings, stat
     settings,
     threads: Object.fromEntries(Object.keys(scenarios).map((id) => [id, threadState(id, status)])),
     rpc: {
+      cacheState: () => ({}),
       threadCache: ({ keys }) =>
         Object.fromEntries(keys.map((key) => [key, rowFor(scenarios[key] ?? "unknown", key, current[key] ?? "auto")])),
       setOverride: ({ threadId, override }) => {

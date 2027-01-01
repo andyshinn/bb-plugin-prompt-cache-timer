@@ -1,8 +1,9 @@
 // Server half (SPEC §5.4): folds thread events into per-thread cache
 // snapshots, stores them in kv, and serves them over the keyed RPC.
 import type { BbPluginApi } from "@get-bb/plugin-sdk";
+import { deriveState } from "./src/cache-state.ts";
 import { rpcContract, threadTag, ttlOverrideSchema, type ThreadCacheRow } from "./src/contract.ts";
-import { settingsDescriptors } from "./src/settings.ts";
+import { readSettings, settingsDescriptors } from "./src/settings.ts";
 import {
   foldEvents,
   SNAPSHOT_EVENT_TYPES,
@@ -10,7 +11,8 @@ import {
   type StoredSnapshot,
   type ThreadEvent,
 } from "./src/snapshot.ts";
-import type { TtlOverride } from "./src/types.ts";
+import { parseTtlTable } from "./src/ttl-table.ts";
+import type { CacheStateKind, TtlOverride } from "./src/types.ts";
 
 export { rpcContract };
 
@@ -45,7 +47,7 @@ async function mapLimit<T, R>(items: readonly T[], limit: number, fn: (item: T) 
 const errMessage = (error: unknown) => (error instanceof Error ? error.message : String(error));
 
 export default async function plugin(bb: BbPluginApi) {
-  bb.settings.define(settingsDescriptors);
+  const settings = bb.settings.define(settingsDescriptors);
 
   const types = [...SNAPSHOT_EVENT_TYPES] as [typeof SNAPSHOT_EVENT_TYPES[number], ...typeof SNAPSHOT_EVENT_TYPES[number][]];
   /** Tail of each thread's work chain; serializes reads and writes per thread. */
@@ -235,13 +237,30 @@ export default async function plugin(bb: BbPluginApi) {
     }).catch((error) => bb.log.warn(`delete ${thread.id} failed: ${errMessage(error)}`));
   });
 
+  const readRows = (ids: readonly string[]) => Promise.all([
+    mapLimit(ids, CONCURRENCY, (id) => readSnapshot(id).catch(() => null)),
+    readOverrides(ids),
+  ]);
+
   bb.rpc.register(rpcContract, {
+    async cacheState({ keys }) {
+      const ids = [...new Set(keys)];
+      const [[snapshots, overrides], values] = await Promise.all([readRows(ids), settings.get()]);
+      const config = readSettings(values);
+      const table = parseTtlTable(config.ttlTable);
+      const now = Date.now();
+      return Object.fromEntries(ids.map((id, i): [string, CacheStateKind] => [id, deriveState({
+        snapshot: snapshots[i] ?? null,
+        isRunning: false,
+        override: overrides.get(id) ?? "auto",
+        userTable: table.ok ? table.rows : [],
+        settings: config,
+        now,
+      }).kind]));
+    },
     async threadCache({ keys }) {
       const ids = [...new Set(keys)];
-      const [snapshots, overrides] = await Promise.all([
-        mapLimit(ids, CONCURRENCY, (id) => readSnapshot(id).catch(() => null)),
-        readOverrides(ids),
-      ]);
+      const [snapshots, overrides] = await readRows(ids);
       const serverNow = Date.now();
       const result: Record<string, ThreadCacheRow> = {};
       ids.forEach((key, i) => {

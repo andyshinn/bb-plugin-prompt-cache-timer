@@ -96,3 +96,15 @@ test("a sync that hits the forward page cap keeps catching up in the background"
   assert.equal(row.snapshot?.reportedTtlMs, 3_600_000);
   await harness.lifecycle.dispose();
 });
+
+test("cacheState tells other plugins the state of an idle thread as time passes", async (t) => {
+  t.mock.timers.enable({ apis: ["Date"], now: 2_000 });
+  const { harness } = await setup([started(1, 1000), usage(2, 2000, 300_000)]);
+  const state = async () => ((await harness.callRpc("cacheState", { keys: [THREAD, THREAD] })) as Record<string, string>)[THREAD];
+  assert.equal(await state(), "warm");
+  t.mock.timers.setTime(1000 + 300_000 - 30_000);
+  assert.equal(await state(), "expiring");
+  t.mock.timers.setTime(1000 + 300_001);
+  assert.equal(await state(), "expired");
+  await harness.lifecycle.dispose();
+});
